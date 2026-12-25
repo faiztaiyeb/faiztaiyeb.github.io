@@ -89,7 +89,6 @@ window.TRANSLATIONS = {
     "books.columns_heading": "Selected Columns",
     "books.more_label": "More writing:",
     "books.catalog_cta": "Browse all writings",
-    "books.buy": "Buy on Rokomari",
 
     "contact.eyebrow": "Contact",
     "contact.heading": "Get in Touch",
@@ -190,7 +189,6 @@ window.TRANSLATIONS = {
     "books.columns_heading": "Uitgelichte columns",
     "books.more_label": "Meer schrijfwerk:",
     "books.catalog_cta": "Bekijk alle publicaties",
-    "books.buy": "Koop bij Rokomari",
 
     "contact.eyebrow": "Contact",
     "contact.heading": "Neem contact op",
@@ -291,7 +289,6 @@ window.TRANSLATIONS = {
     "books.columns_heading": "নির্বাচিত কলাম",
     "books.more_label": "আরও লেখা:",
     "books.catalog_cta": "সব লেখা দেখুন",
-    "books.buy": "রকমারি থেকে কিনুন",
 
     "contact.eyebrow": "যোগাযোগ",
     "contact.heading": "যোগাযোগ করুন",
