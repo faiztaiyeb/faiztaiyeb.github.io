@@ -5,7 +5,8 @@
   "kind": "press",
   "title": "কেমন আছে বাংলাদেশের অর্থনীতি",
   "date": "2026-12-23",
-  "url": "https://www.dailyamardesh.com/op-ed/amdn2q5w1nbim"
+  "url": "https://www.dailyamardesh.com/op-ed/amdn2q5w1nbim",
+  "topic": "economy"
  },
  {
   "outlet": "Amar Desh",
@@ -13,7 +14,8 @@
   "kind": "press",
   "title": "ব্যাংকিং খাতে সাইবার হামলা: এখনই যা করা দরকার",
   "date": "2026-12-22",
-  "url": "https://www.dailyamardesh.com/op-ed/sub-editorial/amd0ital8hqtq"
+  "url": "https://www.dailyamardesh.com/op-ed/sub-editorial/amd0ital8hqtq",
+  "topic": "technology"
  },
  {
   "outlet": "Daily Waadaa",
@@ -21,7 +23,8 @@
   "kind": "press",
   "title": "Why Bangladesh’s banks can no longer afford to treat ‘proper’ cybersecurity as a ‘cost’",
   "date": "2026-12-21",
-  "url": "https://dailywaadaa.com/analysis/2026/12/21/why-bangladeshs-banks-can-no-longer-afford-to-treat-proper-cybersecurity-as-a-cost"
+  "url": "https://dailywaadaa.com/analysis/2026/12/21/why-bangladeshs-banks-can-no-longer-afford-to-treat-proper-cybersecurity-as-a-cost",
+  "topic": "technology"
  },
  {
   "outlet": "Daily Waadaa",
@@ -29,7 +32,8 @@
   "kind": "press",
   "title": "Why and how India must reset its Bangladesh policy",
   "date": "2026-10-02",
-  "url": "https://dailywaadaa.com/long-read/2026/10/02/why-and-how-india-must-reset-its-bangladesh-policy"
+  "url": "https://dailywaadaa.com/long-read/2026/10/02/why-and-how-india-must-reset-its-bangladesh-policy",
+  "topic": "foreign"
  },
  {
   "outlet": "Daily Waadaa",
@@ -37,7 +41,8 @@
   "kind": "press",
   "title": "The Miraj Sheikh precedent",
   "date": "2026-09-01",
-  "url": "https://dailywaadaa.com/opinion/2026/09/01/the-miraj-sheikh-precedent"
+  "url": "https://dailywaadaa.com/opinion/2026/09/01/the-miraj-sheikh-precedent",
+  "topic": "politics"
  },
  {
   "outlet": "Engineer's Diary",
@@ -45,7 +50,8 @@
   "kind": "blog",
   "title": "বাংলাদেশে বিদেশি তেল কোম্পানির আসা-যাওয়ার গল্পঃ যে সমুদ্র অর্ধ শতক ধরে অপেক্ষা করছে।",
   "date": "2026-08-18",
-  "url": "https://engineerdiary.com/oil-gas-drilling-bangladesh/"
+  "url": "https://engineerdiary.com/oil-gas-drilling-bangladesh/",
+  "topic": "energy"
  },
  {
   "outlet": "Amar Desh",
@@ -53,7 +59,8 @@
   "kind": "press",
   "title": "বিদ্যুৎ ও জ্বালানি সমস্যা সমাধানে সরকারের এখন যা করণীয়",
   "date": "2026-08-12",
-  "url": "https://www.dailyamardesh.com/op-ed/sub-editorial/amd7ngtp0jfap"
+  "url": "https://www.dailyamardesh.com/op-ed/sub-editorial/amd7ngtp0jfap",
+  "topic": "energy"
  },
  {
   "outlet": "Amar Desh",
@@ -61,7 +68,8 @@
   "kind": "press",
   "title": "রক্তের ঋণ শোধ হয়নি",
   "date": "2026-08-05",
-  "url": "https://www.dailyamardesh.com/july-revolution/amdelc4islj4z"
+  "url": "https://www.dailyamardesh.com/july-revolution/amdelc4islj4z",
+  "topic": "politics"
  },
  {
   "outlet": "Amar Desh",
@@ -69,7 +77,8 @@
   "kind": "press",
   "title": "অর্থনীতিতে মুদ্রাস্ফীতির একাধিক আঘাত",
   "date": "2026-08-03",
-  "url": "https://www.dailyamardesh.com/op-ed/sub-editorial/amdvi65cjrfps"
+  "url": "https://www.dailyamardesh.com/op-ed/sub-editorial/amdvi65cjrfps",
+  "topic": "economy"
  },
  {
   "outlet": "The Business Standard",
@@ -77,7 +86,8 @@
   "kind": "press",
   "title": "Every inflationary lever is being pulled at once",
   "date": "2026-08-01",
-  "url": "https://www.tbsnews.net/thoughts/every-inflationary-lever-being-pulled-once-1503821"
+  "url": "https://www.tbsnews.net/thoughts/every-inflationary-lever-being-pulled-once-1503821",
+  "topic": "economy"
  },
  {
   "outlet": "Amar Desh",
@@ -85,7 +95,8 @@
   "kind": "press",
   "title": "ভারতে গণঅভ্যুত্থান হয় না কেন?",
   "date": "2026-07-22",
-  "url": "https://www.dailyamardesh.com/op-ed/amdkh8v8ni1nf"
+  "url": "https://www.dailyamardesh.com/op-ed/amdkh8v8ni1nf",
+  "topic": "foreign"
  },
  {
   "outlet": "Daily Waadaa",
@@ -93,7 +104,8 @@
   "kind": "press",
   "title": "Bangladesh's Left is fighting shadows",
   "date": "2026-07-17",
-  "url": "https://dailywaadaa.com/opinion/2026/07/17/bangladeshs-left-is-fighting-shadows"
+  "url": "https://dailywaadaa.com/opinion/2026/07/17/bangladeshs-left-is-fighting-shadows",
+  "topic": "politics"
  },
  {
   "outlet": "Daily Waadaa",
@@ -101,7 +113,8 @@
   "kind": "press",
   "title": "The shrinking world of Sheikh Hasina",
   "date": "2026-07-15",
-  "url": "https://www.dailywaadaa.com/opinion/2026/07/15/the-shrinking-world-of-sheikh-hasina"
+  "url": "https://www.dailywaadaa.com/opinion/2026/07/15/the-shrinking-world-of-sheikh-hasina",
+  "topic": "politics"
  },
  {
   "outlet": "Daily Waadaa",
@@ -109,7 +122,8 @@
   "kind": "press",
   "title": "Bangladesh’s strategic recalibration in a multipolar world",
   "date": "2026-06-24",
-  "url": "https://dailywaadaa.com/opinion/2026/06/24/bangladeshs-strategic-recalibration-in-a-multipolar-world"
+  "url": "https://dailywaadaa.com/opinion/2026/06/24/bangladeshs-strategic-recalibration-in-a-multipolar-world",
+  "topic": "foreign"
  },
  {
   "outlet": "Amar Desh",
@@ -117,7 +131,8 @@
   "kind": "press",
   "title": "কেমন হল নতুন বিএনপি সরকারের বাজেট?",
   "date": "2026-06-16",
-  "url": "https://www.dailyamardesh.com/op-ed/amdajg3pzepol"
+  "url": "https://www.dailyamardesh.com/op-ed/amdajg3pzepol",
+  "topic": "economy"
  },
  {
   "outlet": "Jatiyo Orthoniti",
@@ -125,7 +140,8 @@
   "kind": "press",
   "title": "সোলার বিপ্লবের অসম্পূর্ণ গল্প",
   "date": "2026-05-18",
-  "url": "https://jatiyoarthoniti.com/2026/05/18/solar-biplber-osmpuurn-glp"
+  "url": "https://jatiyoarthoniti.com/2026/05/18/solar-biplber-osmpuurn-glp",
+  "topic": "energy"
  },
  {
   "outlet": "The Business Standard Bangla",
@@ -133,7 +149,8 @@
   "kind": "press",
   "title": "মার্কিন-বাংলাদেশ বাণিজ্য চুক্তি: একটি অসম্পূর্ণ বিশ্লেষণ",
   "date": "2026-05-17",
-  "url": "https://www.tbsnews.net/bangla/opinion/news-details-491646"
+  "url": "https://www.tbsnews.net/bangla/opinion/news-details-491646",
+  "topic": "economy"
  },
  {
   "outlet": "Amar Desh",
@@ -141,7 +158,8 @@
   "kind": "press",
   "title": "যুক্তরাষ্ট্র-বাংলাদেশ বাণিজ্য চুক্তি: একটি অসম্পূর্ণ বিশ্লেষণ",
   "date": "2026-05-15",
-  "url": "https://www.dailyamardesh.com/op-ed/amdflmabgnwd0"
+  "url": "https://www.dailyamardesh.com/op-ed/amdflmabgnwd0",
+  "topic": "economy"
  },
  {
   "outlet": "Engineer's Diary",
@@ -149,7 +167,8 @@
   "kind": "blog",
   "title": "পদ্মা ব্যারেজ এর টেকনিক্যাল ইম্পরটেন্স কতটুকু?",
   "date": "2026-05-13",
-  "url": "https://engineerdiary.com/%e0%a6%aa%e0%a6%a6%e0%a7%8d%e0%a6%ae%e0%a6%be-%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%9c-%e0%a6%8f%e0%a6%b0-%e0%a6%9f%e0%a7%87%e0%a6%95%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a7%8d/"
+  "url": "https://engineerdiary.com/%e0%a6%aa%e0%a6%a6%e0%a7%8d%e0%a6%ae%e0%a6%be-%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%9c-%e0%a6%8f%e0%a6%b0-%e0%a6%9f%e0%a7%87%e0%a6%95%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a7%8d/",
+  "topic": "environment"
  },
  {
   "outlet": "Amar Desh",
@@ -157,7 +176,8 @@
   "kind": "press",
   "title": "বাংলাদেশের আইনশৃঙ্খলা বাহিনী ও গোয়েন্দাগুলোর অভ্যন্তরীণ সংকট",
   "date": "2026-05-12",
-  "url": "https://www.dailyamardesh.com/op-ed/amdedwu5ztpw7"
+  "url": "https://www.dailyamardesh.com/op-ed/amdedwu5ztpw7",
+  "topic": "politics"
  },
  {
   "outlet": "Amar Desh",
@@ -165,7 +185,8 @@
   "kind": "press",
   "title": "ইনসেন্টিভ ও পেনাল্টি কেন্দ্রিক সমাধানের সম্ভাব্য পথ!",
   "date": "2026-05-07",
-  "url": "https://www.dailyamardesh.com/op-ed/amdlwng31kukj"
+  "url": "https://www.dailyamardesh.com/op-ed/amdlwng31kukj",
+  "topic": "energy"
  },
  {
   "outlet": "Amar Desh",
@@ -173,7 +194,8 @@
   "kind": "press",
   "title": "মেটা কেন ব্যক্তিগত উপাত্ত সুরক্ষা অধ্যাদেশে চাপ দিয়েছে",
   "date": "2026-03-16",
-  "url": "https://www.dailyamardesh.com/op-ed/editorial/amdnh4y63khjk"
+  "url": "https://www.dailyamardesh.com/op-ed/editorial/amdnh4y63khjk",
+  "topic": "technology"
  },
  {
   "outlet": "The Business Standard",
@@ -181,7 +203,8 @@
   "kind": "press",
   "title": "The business of child data profiling: Why did Meta exert undue pressure on the Data Protection Ordinance?",
   "date": "2026-03-14",
-  "url": "https://www.tbsnews.net/thoughts/business-child-data-profiling-why-did-meta-exert-undue-pressure-data-protection-ordinance"
+  "url": "https://www.tbsnews.net/thoughts/business-child-data-profiling-why-did-meta-exert-undue-pressure-data-protection-ordinance",
+  "topic": "technology"
  },
  {
   "outlet": "Amar Desh",
@@ -189,7 +212,8 @@
   "kind": "press",
   "title": "যুদ্ধের এক সংকটে জ্বালানি, রিজার্ভ ও সুদের হারের তিন পরীক্ষায় বাংলাদেশ!",
   "date": "2026-03-03",
-  "url": "https://www.dailyamardesh.com/op-ed/amdneqceqyqwu"
+  "url": "https://www.dailyamardesh.com/op-ed/amdneqceqyqwu",
+  "topic": "economy"
  },
  {
   "outlet": "The Business Standard Bangla",
@@ -197,7 +221,8 @@
   "kind": "press",
   "title": "গণঅভ্যুত্থান-পরবর্তী সময়ে ডিজিটাল রূপান্তর: তথ্যপ্রযুক্তিতে নব অভিযাত্রা",
   "date": "2025-10-22",
-  "url": "https://www.tbsnews.net/bangla/opinion/news-details-404501"
+  "url": "https://www.tbsnews.net/bangla/opinion/news-details-404501",
+  "topic": "technology"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -205,7 +230,8 @@
   "kind": "blog",
   "title": "ইন্টারনেট সার্বভৌমত্ব",
   "date": "2025-01-23",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30371330"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30371330",
+  "topic": "technology"
  },
  {
   "outlet": "Prothom Alo",
@@ -213,7 +239,8 @@
   "kind": "press",
   "title": "আনুপাতিক প্রতিনিধিত্ব: দেশের নির্বাচনব্যবস্থায় প্রয়োগ করা কি সম্ভব",
   "date": "2024-11-08",
-  "url": "https://www.prothomalo.com/opinion/column/hkb1vk18uo"
+  "url": "https://www.prothomalo.com/opinion/column/hkb1vk18uo",
+  "topic": "politics"
  },
  {
   "outlet": "Bonik Barta",
@@ -221,7 +248,8 @@
   "kind": "press",
   "title": "দেশের অর্থনৈতিক উন্নয়নে আইসিটি খাতকে গুরুত্ব দেয়া হোক",
   "date": "2024-11-02",
-  "url": "https://bonikbarta.com/editorial/wuMbD4kK3XMDlEPg"
+  "url": "https://bonikbarta.com/editorial/wuMbD4kK3XMDlEPg",
+  "topic": "technology"
  },
  {
   "outlet": "The Daily Star",
@@ -229,7 +257,8 @@
   "kind": "press",
   "title": "An effective credit rating system could be a real game-changer",
   "date": "2024-10-31",
-  "url": "https://www.thedailystar.net/opinion/views/news/effective-credit-rating-system-could-be-real-game-changer-3740626"
+  "url": "https://www.thedailystar.net/opinion/views/news/effective-credit-rating-system-could-be-real-game-changer-3740626",
+  "topic": "economy"
  },
  {
   "outlet": "New Age",
@@ -237,7 +266,8 @@
   "kind": "press",
   "title": "Beyond LDC hype: is Bangladesh ready for challenges?",
   "date": "2024-10-10",
-  "url": "https://www.newagebd.net/print/post/247347"
+  "url": "https://www.newagebd.net/print/post/247347",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -245,7 +275,8 @@
   "kind": "press",
   "title": "ভারতকে ‘বিদ্যুৎ করিডর’ নয়",
   "date": "2024-09-18",
-  "url": "https://www.prothomalo.com/opinion/column/bi27bva1f1"
+  "url": "https://www.prothomalo.com/opinion/column/bi27bva1f1",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo English",
@@ -253,7 +284,8 @@
   "kind": "press",
   "title": "No power corridor to India before further research",
   "date": "2024-09-18",
-  "url": "https://en.prothomalo.com/opinion/op-ed/rbt4c6cxxb"
+  "url": "https://en.prothomalo.com/opinion/op-ed/rbt4c6cxxb",
+  "topic": "energy"
  },
  {
   "outlet": "The Daily Star",
@@ -261,7 +293,8 @@
   "kind": "press",
   "title": "How should Bangladesh deal with Adani’s $800m outstanding bill?",
   "date": "2024-09-14",
-  "url": "https://www.thedailystar.net/opinion/views/news/how-should-bangladesh-deal-adanis-800m-outstanding-bill-3702296"
+  "url": "https://www.thedailystar.net/opinion/views/news/how-should-bangladesh-deal-adanis-800m-outstanding-bill-3702296",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo",
@@ -269,7 +302,8 @@
   "kind": "press",
   "title": "নেতা হতে চাইলে ছাত্র–তরুণদের যা করতে হবে",
   "date": "2024-09-06",
-  "url": "https://www.prothomalo.com/opinion/column/euz4yv5o2b"
+  "url": "https://www.prothomalo.com/opinion/column/euz4yv5o2b",
+  "topic": "politics"
  },
  {
   "outlet": "The Daily Star",
@@ -277,7 +311,8 @@
   "kind": "press",
   "title": "Charting a new course",
   "date": "2024-08-26",
-  "url": "https://www.thedailystar.net/opinion/views/news/charting-new-course-3686141"
+  "url": "https://www.thedailystar.net/opinion/views/news/charting-new-course-3686141",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -285,7 +320,8 @@
   "kind": "press",
   "title": "সারশিল্পকে না বাঁচালে খাদ্যনিরাপত্তা নিশ্চিত করা সম্ভব না",
   "date": "2024-08-20",
-  "url": "https://www.prothomalo.com/opinion/column/e7a4t3s4uy"
+  "url": "https://www.prothomalo.com/opinion/column/e7a4t3s4uy",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -293,7 +329,8 @@
   "kind": "press",
   "title": "শিক্ষা খাত পুনর্গঠন ছাড়া আমাদের সর্বনাশ ঠেকানো যাবে না",
   "date": "2024-08-14",
-  "url": "https://www.prothomalo.com/opinion/column/e2y2kgjazb"
+  "url": "https://www.prothomalo.com/opinion/column/e2y2kgjazb",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -301,7 +338,8 @@
   "kind": "press",
   "title": "এই সময়ে দ্রুত যা করতে হবে",
   "date": "2024-08-06",
-  "url": "https://www.prothomalo.com/opinion/column/3okmz3h4qy"
+  "url": "https://www.prothomalo.com/opinion/column/3okmz3h4qy",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -309,7 +347,8 @@
   "kind": "press",
   "title": "মধ্য আয়ের দেশের সম্মান পাব, কিন্তু পরিণতি কী",
   "date": "2024-07-10",
-  "url": "https://www.prothomalo.com/opinion/column/fdtbvvikgw"
+  "url": "https://www.prothomalo.com/opinion/column/fdtbvvikgw",
+  "topic": "economy"
  },
  {
   "outlet": "Bangla Outlook",
@@ -317,7 +356,8 @@
   "kind": "press",
   "title": "আদানির বিদ্যুৎ বন্ধ হওয়া থেকে আমরা কী বুঝতে পারি",
   "date": "2024-06-30",
-  "url": "https://www.banglaoutlook.org/analysis/235243"
+  "url": "https://www.banglaoutlook.org/analysis/235243",
+  "topic": "energy"
  },
  {
   "outlet": "Bangla Outlook",
@@ -325,7 +365,8 @@
   "kind": "press",
   "title": "বাংলাদেশের আয় সামান্যই, ভারতের সামরিক ও নিরাপত্তার প্রয়োজনে রেল ট্রানজিট",
   "date": "2024-06-26",
-  "url": "https://www.banglaoutlook.org/opinion/235121"
+  "url": "https://www.banglaoutlook.org/opinion/235121",
+  "topic": "foreign"
  },
  {
   "outlet": "Bangla Outlook",
@@ -333,7 +374,8 @@
   "kind": "press",
   "title": "সেন্টমার্টিন নিয়ে কী ঘটছে, কিছু কি আড়াল করা হচ্ছে",
   "date": "2024-06-15",
-  "url": "https://www.banglaoutlook.org/opinion/234784"
+  "url": "https://www.banglaoutlook.org/opinion/234784",
+  "topic": "foreign"
  },
  {
   "outlet": "Bangla Outlook",
@@ -341,7 +383,8 @@
   "kind": "press",
   "title": "গোঁজামিল, জালিয়াতিপূর্ণ সংখ্যায় ভরা বাজেট",
   "date": "2024-06-08",
-  "url": "https://www.banglaoutlook.org/opinion/234551"
+  "url": "https://www.banglaoutlook.org/opinion/234551",
+  "topic": "economy"
  },
  {
   "outlet": "Bangla Outlook",
@@ -349,7 +392,8 @@
   "kind": "press",
   "title": "বিরোধীদল নিধনের ‘পুরস্কার’ এবং আগাম দায়মুক্তির জনতুষ্টিবাদী ‘হ্যান্ডওয়াশ’ প্রোগ্রাম!",
   "date": "2024-06-04",
-  "url": "https://www.banglaoutlook.org/opinion/234425"
+  "url": "https://www.banglaoutlook.org/opinion/234425",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -357,7 +401,8 @@
   "kind": "press",
   "title": "এবার দরকার সহনীয় ঘাটতির ছোট বাজেট",
   "date": "2024-06-03",
-  "url": "https://www.prothomalo.com/opinion/column/kw7knv9ai9"
+  "url": "https://www.prothomalo.com/opinion/column/kw7knv9ai9",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -365,7 +410,8 @@
   "kind": "press",
   "title": "ঘূর্ণিঝড় নিয়ে এমন সুরক্ষাব্যবস্থা হোক—শুধু জান নয় যাতে মালও বাঁচে",
   "date": "2024-05-31",
-  "url": "https://www.prothomalo.com/opinion/column/xzorudjz4q"
+  "url": "https://www.prothomalo.com/opinion/column/xzorudjz4q",
+  "topic": "environment"
  },
  {
   "outlet": "The Business Standard",
@@ -373,7 +419,8 @@
   "kind": "press",
   "title": "Why are IMF policies failing to achieve macroeconomic stability?",
   "date": "2024-05-31",
-  "url": "https://www.tbsnews.net/thoughts/why-are-imf-policies-failing-achieve-macroeconomic-stability-865101"
+  "url": "https://www.tbsnews.net/thoughts/why-are-imf-policies-failing-achieve-macroeconomic-stability-865101",
+  "topic": "economy"
  },
  {
   "outlet": "Bangla Outlook",
@@ -381,7 +428,8 @@
   "kind": "press",
   "title": "সর্বগ্রাসী দুর্নীতির লাগাম বনাম লোকরঞ্জনবাদের থাবা!",
   "date": "2024-05-31",
-  "url": "https://www.banglaoutlook.org/opinion/234302"
+  "url": "https://www.banglaoutlook.org/opinion/234302",
+  "topic": "politics"
  },
  {
   "outlet": "The Daily Star",
@@ -389,7 +437,8 @@
   "kind": "press",
   "title": "Why are IMF policies failing to stabilise our economy?",
   "date": "2024-05-27",
-  "url": "https://www.thedailystar.net/opinion/views/news/why-are-imf-policies-failing-stabilise-our-economy-3619251"
+  "url": "https://www.thedailystar.net/opinion/views/news/why-are-imf-policies-failing-stabilise-our-economy-3619251",
+  "topic": "economy"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -397,7 +446,8 @@
   "kind": "blog",
   "title": "নতুন গঙ্গা পানি চুক্তি- কখন হবে, গ্যারান্টি ক্লজহীন চুক্তি নবায়ন হবে কিংবা তিস্তার মত ঝুলে যাবে?",
   "date": "2024-05-16",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30361378"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30361378",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -405,7 +455,8 @@
   "kind": "press",
   "title": "বাংলাদেশে আইএমএফের নীতি কাজে দিচ্ছে কি",
   "date": "2024-05-14",
-  "url": "https://www.prothomalo.com/opinion/column/owm5d27hii"
+  "url": "https://www.prothomalo.com/opinion/column/owm5d27hii",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -413,7 +464,8 @@
   "kind": "press",
   "title": "ভারতের সঙ্গে ‘বন্ধুত্বের সর্বোচ্চ স্তরে’ কেন দেশে চীনের বিপুল উত্থান",
   "date": "2024-05-11",
-  "url": "https://www.prothomalo.com/opinion/column/168wgn959y"
+  "url": "https://www.prothomalo.com/opinion/column/168wgn959y",
+  "topic": "foreign"
  },
  {
   "outlet": "Prothom Alo",
@@ -421,7 +473,8 @@
   "kind": "press",
   "title": "বিরোধী দলের রাজনীতিকেও প্রশ্ন করে যেতে হবে",
   "date": "2024-05-05",
-  "url": "https://www.prothomalo.com/opinion/column/jnqzlf8ah9"
+  "url": "https://www.prothomalo.com/opinion/column/jnqzlf8ah9",
+  "topic": "politics"
  },
  {
   "outlet": "The Daily Star Bangla",
@@ -429,7 +482,8 @@
   "kind": "press",
   "title": "ডিক্টেটরস ডিলেমা, স্পিন ডিক্টেটর এবং জনতুষ্টিবাদ",
   "date": "2024-04-08",
-  "url": "https://bangla.thedailystar.net/opinion/views/news-573451"
+  "url": "https://bangla.thedailystar.net/opinion/views/news-573451",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -437,7 +491,8 @@
   "kind": "press",
   "title": "বরং সারা দেশেই কথিত ছাত্ররাজনীতি নিষিদ্ধ নয় কেন",
   "date": "2024-04-06",
-  "url": "https://www.prothomalo.com/opinion/column/cnbwnpvra8"
+  "url": "https://www.prothomalo.com/opinion/column/cnbwnpvra8",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -445,7 +500,8 @@
   "kind": "press",
   "title": "পাটের তৈরি সোনালি ব্যাগের ভবিষ্যৎ কী",
   "date": "2024-03-27",
-  "url": "https://www.prothomalo.com/opinion/column/t50e2j7pf7"
+  "url": "https://www.prothomalo.com/opinion/column/t50e2j7pf7",
+  "topic": "environment"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -454,7 +510,8 @@
   "title": "ভারত ও বাংলাদেশ সম্পর্কে ন্যায্যতা প্রশ্ন",
   "date": "2024-03-20",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2024/03/20/relation-between-india-and-bangladesh/",
-  "note": "first published in Share Biz, 14 March 2024; archived copy"
+  "note": "first published in Share Biz, 14 March 2024; archived copy",
+  "topic": "foreign"
  },
  {
   "outlet": "The Daily Star",
@@ -462,7 +519,8 @@
   "kind": "press",
   "title": "What to make of Petrobangla’s new oil and gas exploration tender?",
   "date": "2024-03-19",
-  "url": "https://www.thedailystar.net/opinion/views/news/what-make-petrobanglas-new-oil-and-gas-exploration-tender-3569436"
+  "url": "https://www.thedailystar.net/opinion/views/news/what-make-petrobanglas-new-oil-and-gas-exploration-tender-3569436",
+  "topic": "energy"
  },
  {
   "outlet": "The Diplomat",
@@ -470,7 +528,8 @@
   "kind": "press",
   "title": "An ‘India Out’ Campaign Gathers Pace in Bangladeshi Social Media",
   "date": "2024-03-15",
-  "url": "https://thediplomat.com/2024/03/an-india-out-campaign-gathers-pace-in-bangladeshi-social-media/"
+  "url": "https://thediplomat.com/2024/03/an-india-out-campaign-gathers-pace-in-bangladeshi-social-media/",
+  "topic": "foreign"
  },
  {
   "outlet": "The Daily Star Bangla",
@@ -478,7 +537,8 @@
   "kind": "press",
   "title": "বাংলাদেশ-ভারত সম্পর্ক, ভারতের নীতি ও কিছু বাস্তবতা",
   "date": "2024-03-13",
-  "url": "https://bangla.thedailystar.net/opinion/views/news-566876"
+  "url": "https://bangla.thedailystar.net/opinion/views/news-566876",
+  "topic": "foreign"
  },
  {
   "outlet": "The Daily Star",
@@ -486,7 +546,8 @@
   "kind": "press",
   "title": "Liberating domestic workers for equity and dignity",
   "date": "2024-02-24",
-  "url": "https://www.thedailystar.net/opinion/views/news/liberating-domestic-workers-equity-and-dignity-3550991"
+  "url": "https://www.thedailystar.net/opinion/views/news/liberating-domestic-workers-equity-and-dignity-3550991",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -494,7 +555,8 @@
   "kind": "press",
   "title": "গৃহশ্রমে নিবন্ধন কেন জরুরি",
   "date": "2024-02-19",
-  "url": "https://www.prothomalo.com/opinion/column/9a009cj8mm"
+  "url": "https://www.prothomalo.com/opinion/column/9a009cj8mm",
+  "topic": "society"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -502,7 +564,8 @@
   "kind": "blog",
   "title": "ক্ষুদ্রঋণ, শিক্ষা বেকারত্ব ও বিসিএস",
   "date": "2024-02-17",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30358681"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30358681",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -510,7 +573,8 @@
   "kind": "press",
   "title": "নতুন শিক্ষাক্রম: ইংরেজি মাধ্যমে ঝোঁক এবং শিক্ষার বেসরকারীকরণ বাড়বে",
   "date": "2024-01-22",
-  "url": "https://www.prothomalo.com/opinion/column/ce2ti1ege3"
+  "url": "https://www.prothomalo.com/opinion/column/ce2ti1ege3",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -518,7 +582,8 @@
   "kind": "press",
   "title": "নতুন বিদ্যুৎ-জ্বালানি মহাপরিকল্পনা যে সংকট তৈরি করবে",
   "date": "2023-12-23",
-  "url": "https://www.prothomalo.com/opinion/column/53itab3d7l"
+  "url": "https://www.prothomalo.com/opinion/column/53itab3d7l",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo English",
@@ -526,7 +591,8 @@
   "kind": "press",
   "title": "Reserve crisis: Where is it headed?",
   "date": "2023-12-13",
-  "url": "https://en.prothomalo.com/opinion/op-ed/tpz74j4eop"
+  "url": "https://en.prothomalo.com/opinion/op-ed/tpz74j4eop",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -534,7 +600,8 @@
   "kind": "press",
   "title": "উচ্চশিক্ষিত বেকার তৈরির কারখানাগুলোর রূপান্তর করবে কে",
   "date": "2023-12-12",
-  "url": "https://www.prothomalo.com/opinion/column/ze1qcdnthd"
+  "url": "https://www.prothomalo.com/opinion/column/ze1qcdnthd",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -542,7 +609,8 @@
   "kind": "press",
   "title": "রিজার্ভ-সংকট কোন ভবিষ্যতের দিকে যাচ্ছে?",
   "date": "2023-12-11",
-  "url": "https://www.prothomalo.com/opinion/column/ubalbphlzb"
+  "url": "https://www.prothomalo.com/opinion/column/ubalbphlzb",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -550,7 +618,8 @@
   "kind": "press",
   "title": "বাংলাদেশে চীনের ফুটপ্রিন্ট কতটা গভীর",
   "date": "2023-11-27",
-  "url": "https://www.prothomalo.com/opinion/column/ifti2brppb"
+  "url": "https://www.prothomalo.com/opinion/column/ifti2brppb",
+  "topic": "foreign"
  },
  {
   "outlet": "The Diplomat",
@@ -558,7 +627,8 @@
   "kind": "press",
   "title": "Bangladeshis Look to the US for Restoration of Democracy",
   "date": "2023-11-27",
-  "url": "https://thediplomat.com/2023/11/bangladeshis-look-to-the-us-for-restoration-of-democracy/"
+  "url": "https://thediplomat.com/2023/11/bangladeshis-look-to-the-us-for-restoration-of-democracy/",
+  "topic": "foreign"
  },
  {
   "outlet": "Prothom Alo",
@@ -566,7 +636,8 @@
   "kind": "press",
   "title": "বাংলাদেশে ‘শিক্ষা’ টেকসই বিনিয়োগের শীর্ষ খাত নয় কেন",
   "date": "2023-11-23",
-  "url": "https://www.prothomalo.com/opinion/column/73u5kb2zrk"
+  "url": "https://www.prothomalo.com/opinion/column/73u5kb2zrk",
+  "topic": "society"
  },
  {
   "outlet": "The Daily Star",
@@ -574,7 +645,8 @@
   "kind": "press",
   "title": "The underprivileged worker is not a machine",
   "date": "2023-11-14",
-  "url": "https://www.thedailystar.net/opinion/views/news/the-underprivileged-worker-not-machine-3468686"
+  "url": "https://www.thedailystar.net/opinion/views/news/the-underprivileged-worker-not-machine-3468686",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -582,7 +654,8 @@
   "kind": "press",
   "title": "পোশাকশিল্প নিয়ে আমরা শুধু গর্বই করে যাব?",
   "date": "2023-11-04",
-  "url": "https://www.prothomalo.com/opinion/column/p7ur3pdg9x"
+  "url": "https://www.prothomalo.com/opinion/column/p7ur3pdg9x",
+  "topic": "economy"
  },
  {
   "outlet": "The Daily Star",
@@ -590,7 +663,8 @@
   "kind": "press",
   "title": "Why Bangladesh Bank's inflation control policy is falling short",
   "date": "2023-10-25",
-  "url": "https://www.thedailystar.net/opinion/views/news/why-bangladesh-banks-inflation-control-policy-falling-short-3452506"
+  "url": "https://www.thedailystar.net/opinion/views/news/why-bangladesh-banks-inflation-control-policy-falling-short-3452506",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -598,7 +672,8 @@
   "kind": "press",
   "title": "আমাদের খাসলতের মূল্য ৮০০ কোটি টাকা?",
   "date": "2023-10-24",
-  "url": "https://www.prothomalo.com/opinion/column/vprq8j8rq2"
+  "url": "https://www.prothomalo.com/opinion/column/vprq8j8rq2",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -606,7 +681,8 @@
   "kind": "press",
   "title": "মূল্যস্ফীতি নিয়ন্ত্রণ ও রিজার্ভ রক্ষায় প্রতিবেশীরা সফল, আমরা কেন ব্যর্থ",
   "date": "2023-10-20",
-  "url": "https://www.prothomalo.com/opinion/column/3e7x5zo7mk"
+  "url": "https://www.prothomalo.com/opinion/column/3e7x5zo7mk",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -614,7 +690,8 @@
   "kind": "press",
   "title": "উন্নয়ন না ডলার পাচারের আয়োজন?",
   "date": "2023-10-13",
-  "url": "https://www.prothomalo.com/opinion/column/of5i1ktrhx"
+  "url": "https://www.prothomalo.com/opinion/column/of5i1ktrhx",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -622,7 +699,8 @@
   "kind": "press",
   "title": "দেশের অর্থনীতিতে এসব কী ঘটছে",
   "date": "2023-10-07",
-  "url": "https://www.prothomalo.com/opinion/column/u0o4en7mdp"
+  "url": "https://www.prothomalo.com/opinion/column/u0o4en7mdp",
+  "topic": "economy"
  },
  {
   "outlet": "Samakal",
@@ -630,7 +708,8 @@
   "kind": "press",
   "title": "রেমিট্যান্স কমার দুটি বড় কারণ",
   "date": "2023-09-24",
-  "url": "https://samakal.com/opinion/article/2309197967/%E0%A6%B0%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8-%E0%A6%95%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A7%9C-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A3"
+  "url": "https://samakal.com/opinion/article/2309197967/%E0%A6%B0%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8-%E0%A6%95%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A7%9C-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A3",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -638,7 +717,8 @@
   "kind": "press",
   "title": "ইইউ পার্লামেন্টে প্রস্তাব ও নির্বাচনে পর্যবেক্ষক না পাঠানোর বার্তা কী",
   "date": "2023-09-23",
-  "url": "https://www.prothomalo.com/opinion/column/vc9dqwqn8f"
+  "url": "https://www.prothomalo.com/opinion/column/vc9dqwqn8f",
+  "topic": "politics"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -647,7 +727,8 @@
   "title": "Accountability must prevail against the rising Tides of Money Laundering!",
   "date": "2023-09-21",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2023/09/21/accountability-must-prevail-against-the-rising-tides-of-money-laundering/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "economy"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -656,7 +737,8 @@
   "title": "বাংলাদেশের তথ্যপ্রযুক্তি অবকাঠামো এবং ডিজিটাল এরিনা এতটা অনিরাপদ ও ঝুঁকিপূর্ণ কেন?",
   "date": "2023-09-20",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2023/09/20/why-is-bangladeshs-it-infrastructure-and-digital-arena-so-unsafe-and-vulnerable/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "technology"
  },
  {
   "outlet": "The Daily Star",
@@ -664,7 +746,8 @@
   "kind": "press",
   "title": "Bangladesh has many ways to tackle money laundering",
   "date": "2023-09-11",
-  "url": "https://www.thedailystar.net/opinion/views/news/bangladesh-has-many-ways-tackle-money-laundering-3416091"
+  "url": "https://www.thedailystar.net/opinion/views/news/bangladesh-has-many-ways-tackle-money-laundering-3416091",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -672,7 +755,8 @@
   "kind": "press",
   "title": "যে কারণে মাখোঁর ঢাকা সফর গুরুত্বপূর্ণ",
   "date": "2023-09-08",
-  "url": "https://www.prothomalo.com/opinion/column/z5yq9ddxs5"
+  "url": "https://www.prothomalo.com/opinion/column/z5yq9ddxs5",
+  "topic": "foreign"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -680,7 +764,8 @@
   "kind": "blog",
   "title": "ভোঁতা হয়ে গেছে বাংলাদেশের পররাষ্ট্রনীতি, অকার্যকর পররাষ্ট্র মন্ত্রণালয়!",
   "date": "2023-09-06",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30352927"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30352927",
+  "topic": "foreign"
  },
  {
   "outlet": "The Daily Star",
@@ -688,7 +773,8 @@
   "kind": "press",
   "title": "When public servants get punished for doing their job",
   "date": "2023-08-28",
-  "url": "https://www.thedailystar.net/opinion/views/news/when-public-servants-get-punished-doing-their-job-3405271"
+  "url": "https://www.thedailystar.net/opinion/views/news/when-public-servants-get-punished-doing-their-job-3405271",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo",
@@ -696,7 +782,8 @@
   "kind": "press",
   "title": "সর্বজনীন পেনশন: পাঁচ কোটি বেকার কি বাইরে থাকবে",
   "date": "2023-08-20",
-  "url": "https://www.prothomalo.com/opinion/column/ljm0yegb35"
+  "url": "https://www.prothomalo.com/opinion/column/ljm0yegb35",
+  "topic": "economy"
  },
  {
   "outlet": "The Daily Star",
@@ -704,7 +791,8 @@
   "kind": "press",
   "title": "Can equitable security be ensured?",
   "date": "2023-08-19",
-  "url": "https://www.thedailystar.net/opinion/views/news/can-equitable-security-be-ensured-3397951"
+  "url": "https://www.thedailystar.net/opinion/views/news/can-equitable-security-be-ensured-3397951",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -712,7 +800,8 @@
   "kind": "press",
   "title": "চট্টগ্রাম শহরের উন্নয়ন নিয়ে কেন এত অজ্ঞতা, অনিচ্ছা ও ভুল?",
   "date": "2023-08-08",
-  "url": "https://www.prothomalo.com/opinion/column/9xjzxfmllt"
+  "url": "https://www.prothomalo.com/opinion/column/9xjzxfmllt",
+  "topic": "environment"
  },
  {
   "outlet": "New Age",
@@ -720,7 +809,8 @@
   "kind": "press",
   "title": "Counting cost of democracy deficit",
   "date": "2023-08-07",
-  "url": "https://www.newagebd.net/article/208748/counting-cost-of-democracy-deficit"
+  "url": "https://www.newagebd.net/article/208748/counting-cost-of-democracy-deficit",
+  "topic": "politics"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -728,7 +818,8 @@
   "kind": "blog",
   "title": "'আই হেইট পলিটিক্স' মধ্যবিত্ত রুপান্তরকে নিউ শেইপ দিতে চিন্তার নতুন বিন্যাস দরকার!",
   "date": "2023-08-05",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30351846"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30351846",
+  "topic": "politics"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -736,7 +827,8 @@
   "kind": "blog",
   "title": "\"আওয়ামী লীগ বা বিএনপি যেই হোক, জনগণের প্রত্যক্ষ ভোটে নির্বাচিত ক্ষমতা ম্যাটার করে।\"",
   "date": "2023-08-01",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30351730"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30351730",
+  "topic": "politics"
  },
  {
   "outlet": "The Daily Star",
@@ -744,7 +836,8 @@
   "kind": "press",
   "title": "Unravelling the insecurity in our IT infrastructure",
   "date": "2023-07-26",
-  "url": "https://www.thedailystar.net/opinion/views/news/unravelling-the-insecurity-our-it-infrastructure-3378486"
+  "url": "https://www.thedailystar.net/opinion/views/news/unravelling-the-insecurity-our-it-infrastructure-3378486",
+  "topic": "technology"
  },
  {
   "outlet": "Prothom Alo",
@@ -752,7 +845,8 @@
   "kind": "press",
   "title": "রিজার্ভ চুরি থেকে তথ্য ফাঁস: ডিজিটাল নিরাপত্তা কেন এতটা দুর্বল?",
   "date": "2023-07-14",
-  "url": "https://www.prothomalo.com/opinion/column/5giiko9kkw"
+  "url": "https://www.prothomalo.com/opinion/column/5giiko9kkw",
+  "topic": "technology"
  },
  {
   "outlet": "Samakal",
@@ -760,7 +854,8 @@
   "kind": "press",
   "title": "ডিজিটাল নিরাপত্তার গোড়ায় গলদ",
   "date": "2023-07-11",
-  "url": "https://samakal.com/opinion/article/2307182782/%E0%A6%A1%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A6%B2%E0%A6%A6"
+  "url": "https://samakal.com/opinion/article/2307182782/%E0%A6%A1%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A6%B2%E0%A6%A6",
+  "topic": "technology"
  },
  {
   "outlet": "Samakal",
@@ -768,7 +863,8 @@
   "kind": "press",
   "title": "রপ্তানিমুখী চামড়া শিল্প কীসের খপ্পরে?",
   "date": "2023-07-02",
-  "url": "https://samakal.com/opinion/article/181144/"
+  "url": "https://samakal.com/opinion/article/181144/",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -776,7 +872,8 @@
   "kind": "press",
   "title": "রাজনৈতিক স্থিতিশীলতা সত্ত্বেও চামড়াশিল্প টেকসই হয়নি কেন",
   "date": "2023-06-27",
-  "url": "https://www.prothomalo.com/opinion/column/3eaw3narwe"
+  "url": "https://www.prothomalo.com/opinion/column/3eaw3narwe",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -784,7 +881,8 @@
   "kind": "press",
   "title": "ব্রিকসে যোগদান আদৌ কি কোনো সম্ভাবনা তৈরি করবে?",
   "date": "2023-06-23",
-  "url": "https://www.prothomalo.com/opinion/column/e3hx1ecmwo"
+  "url": "https://www.prothomalo.com/opinion/column/e3hx1ecmwo",
+  "topic": "foreign"
  },
  {
   "outlet": "Samakal",
@@ -792,7 +890,8 @@
   "kind": "press",
   "title": "টাকা ও ডলারের খোঁজে দিশেহারা",
   "date": "2023-06-13",
-  "url": "https://samakal.com/opinion/article/2306178060/%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%93-%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%96%E0%A7%87%E0%A6%BE%E0%A6%81%E0%A6%9C%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE"
+  "url": "https://samakal.com/opinion/article/2306178060/%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%93-%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%96%E0%A7%87%E0%A6%BE%E0%A6%81%E0%A6%9C%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -800,7 +899,8 @@
   "kind": "press",
   "title": "শিশু রিফাতের কাছে জাতীয় মাছ কেন পাঙাশ?",
   "date": "2023-06-07",
-  "url": "https://www.prothomalo.com/opinion/column/zh439hlk65"
+  "url": "https://www.prothomalo.com/opinion/column/zh439hlk65",
+  "topic": "economy"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -808,7 +908,8 @@
   "kind": "blog",
   "title": "আসেন বাজেটের ভালো ২টা দিক নিয়ে কথা বলি!",
   "date": "2023-06-03",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30349812"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30349812",
+  "topic": "economy"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -816,7 +917,8 @@
   "kind": "blog",
   "title": "সব রুট সরকারের পতনের পথেই মিলছে!",
   "date": "2023-05-29",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30349701"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30349701",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -824,7 +926,8 @@
   "kind": "press",
   "title": "নির্বাচন প্রশ্নে নতুন মার্কিন ভিসা নীতির তাৎপর্য কী?",
   "date": "2023-05-26",
-  "url": "https://www.prothomalo.com/opinion/column/oogyipev1w"
+  "url": "https://www.prothomalo.com/opinion/column/oogyipev1w",
+  "topic": "politics"
  },
  {
   "outlet": "The Daily Star",
@@ -832,7 +935,8 @@
   "kind": "press",
   "title": "What is the future of Bangladesh’s debt-ridden macroeconomy?",
   "date": "2023-05-23",
-  "url": "https://www.thedailystar.net/opinion/views/news/what-the-future-bangladeshs-debt-ridden-macroeconomy-3327626"
+  "url": "https://www.thedailystar.net/opinion/views/news/what-the-future-bangladeshs-debt-ridden-macroeconomy-3327626",
+  "topic": "economy"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -841,7 +945,8 @@
   "title": "বিদ্যুৎ বিপ্লব টেকসই হলো?",
   "date": "2023-05-22",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2023/05/22/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%AC-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A6%B8%E0%A6%87-%E0%A6%B9%E0%A6%B2%E0%A7%8B/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "energy"
  },
  {
   "outlet": "The Daily Star",
@@ -849,7 +954,8 @@
   "kind": "press",
   "title": "How sustainable is our 'electricity revolution'?",
   "date": "2023-05-06",
-  "url": "https://www.thedailystar.net/opinion/views/news/how-sustainable-our-electricity-revolution-3312631"
+  "url": "https://www.thedailystar.net/opinion/views/news/how-sustainable-our-electricity-revolution-3312631",
+  "topic": "energy"
  },
  {
   "outlet": "Samakal",
@@ -857,7 +963,8 @@
   "kind": "press",
   "title": "বিদ্যুৎ বিপ্লবের দাম, দেনা ও দায়",
   "date": "2023-05-06",
-  "url": "https://samakal.com/opinion/article/2305171199/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%A6%E0%A7%87%E0%A6%A8%E0%A6%BE-%E0%A6%93-%E0%A6%A6%E0%A6%BE%E0%A7%9F"
+  "url": "https://samakal.com/opinion/article/2305171199/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%A6%E0%A7%87%E0%A6%A8%E0%A6%BE-%E0%A6%93-%E0%A6%A6%E0%A6%BE%E0%A7%9F",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo",
@@ -865,7 +972,8 @@
   "kind": "press",
   "title": "ডিজিটাল রূপান্তরের কালে কৃষক-শ্রমিকেরা কেন ‘নায়ক’ হতে পারেন না?",
   "date": "2023-05-03",
-  "url": "https://www.prothomalo.com/opinion/column/j8smuwmzqw"
+  "url": "https://www.prothomalo.com/opinion/column/j8smuwmzqw",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -873,7 +981,8 @@
   "kind": "press",
   "title": "লোডশেডিং থামবে কবে",
   "date": "2023-04-21",
-  "url": "https://www.prothomalo.com/opinion/column/aht97d5hsd"
+  "url": "https://www.prothomalo.com/opinion/column/aht97d5hsd",
+  "topic": "energy"
  },
  {
   "outlet": "The Daily Star",
@@ -881,7 +990,8 @@
   "kind": "press",
   "title": "How reliable is government data on unemployment?",
   "date": "2023-04-18",
-  "url": "https://www.thedailystar.net/opinion/views/news/how-reliable-government-data-unemployment-3299066"
+  "url": "https://www.thedailystar.net/opinion/views/news/how-reliable-government-data-unemployment-3299066",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -889,7 +999,8 @@
   "kind": "press",
   "title": "ঢাকাকে বাঁচাতে কিছুই কি করার নেই?",
   "date": "2023-04-06",
-  "url": "https://www.prothomalo.com/opinion/column/3ojtlk809x"
+  "url": "https://www.prothomalo.com/opinion/column/3ojtlk809x",
+  "topic": "environment"
  },
  {
   "outlet": "Samakal",
@@ -897,7 +1008,8 @@
   "kind": "press",
   "title": "অরক্ষিত মহানগরী করণীয় কী",
   "date": "2023-04-04",
-  "url": "https://samakal.com/chaturango/article/2304165999/%E0%A6%85%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%97%E0%A6%B0%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A6%A3%E0%A7%80%E0%A7%9F-%E0%A6%95%E0%A7%80"
+  "url": "https://samakal.com/chaturango/article/2304165999/%E0%A6%85%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%97%E0%A6%B0%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A6%A3%E0%A7%80%E0%A7%9F-%E0%A6%95%E0%A7%80",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -905,7 +1017,8 @@
   "kind": "press",
   "title": "আইএমএফের শর্ত কি মানুষকে নতুন দারিদ্র্যের মুখে ঠেলে দিচ্ছে",
   "date": "2023-04-03",
-  "url": "https://www.prothomalo.com/opinion/column/3gb1b0ypfj"
+  "url": "https://www.prothomalo.com/opinion/column/3gb1b0ypfj",
+  "topic": "economy"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -914,7 +1027,8 @@
   "title": "Problems & Concerns In The Draft Data Protection Act!",
   "date": "2023-03-31",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2023/03/31/problems-concerns-in-the-draft-data-protection-act/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "technology"
  },
  {
   "outlet": "The Daily Star",
@@ -922,7 +1036,8 @@
   "kind": "press",
   "title": "Why the Draft Data Protection Act is concerning",
   "date": "2023-03-14",
-  "url": "https://www.thedailystar.net/opinion/views/news/why-the-draft-data-protection-act-concerning-3271311"
+  "url": "https://www.thedailystar.net/opinion/views/news/why-the-draft-data-protection-act-concerning-3271311",
+  "topic": "technology"
  },
  {
   "outlet": "Prothom Alo",
@@ -930,7 +1045,8 @@
   "kind": "press",
   "title": "উপাত্ত সুরক্ষা আইন নিয়ে জাতিসংঘ ও যুক্তরাষ্ট্রের আপত্তি কোথায়?",
   "date": "2023-02-28",
-  "url": "https://www.prothomalo.com/opinion/column/9r4izl53zl"
+  "url": "https://www.prothomalo.com/opinion/column/9r4izl53zl",
+  "topic": "technology"
  },
  {
   "outlet": "The Daily Star",
@@ -938,7 +1054,8 @@
   "kind": "press",
   "title": "The expanding horizon of thought policing",
   "date": "2023-02-26",
-  "url": "https://www.thedailystar.net/opinion/views/news/the-expanding-horizon-thought-policing-3257871"
+  "url": "https://www.thedailystar.net/opinion/views/news/the-expanding-horizon-thought-policing-3257871",
+  "topic": "politics"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -947,7 +1064,8 @@
   "title": "Thought Policing and Thought Crime: A Daring Dagger to Criminalize Thought!",
   "date": "2023-02-26",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2023/02/26/thought-policing-and-thought-crime-a-daring-dagger-to-criminalize-thought/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -955,7 +1073,8 @@
   "kind": "press",
   "title": "চিন্তা যেখানে ‘অপরাধ’সেখানে চিন্তা-পুলিশেরও বিস্তার ঘটবে",
   "date": "2023-02-20",
-  "url": "https://www.prothomalo.com/opinion/column/5qimlr4h6o"
+  "url": "https://www.prothomalo.com/opinion/column/5qimlr4h6o",
+  "topic": "politics"
  },
  {
   "outlet": "The Daily Star Bangla",
@@ -963,7 +1082,8 @@
   "kind": "press",
   "title": "বাংলাদেশ ব্যাংক কি ঋণখেলাপিদের ‘অভিভাবকত্ব’ নিয়েছে",
   "date": "2023-02-14",
-  "url": "https://bangla.thedailystar.net/opinion/views/news-451011"
+  "url": "https://bangla.thedailystar.net/opinion/views/news-451011",
+  "topic": "economy"
  },
  {
   "outlet": "The Daily Star",
@@ -971,7 +1091,8 @@
   "kind": "press",
   "title": "What threats does ChatGPT pose to academia?",
   "date": "2023-02-05",
-  "url": "https://www.thedailystar.net/opinion/views/news/what-threats-does-chatgpt-pose-academia-3239911"
+  "url": "https://www.thedailystar.net/opinion/views/news/what-threats-does-chatgpt-pose-academia-3239911",
+  "topic": "technology"
  },
  {
   "outlet": "The Daily Star",
@@ -979,7 +1100,8 @@
   "kind": "press",
   "title": "A glaring example of government intrusion",
   "date": "2023-01-20",
-  "url": "https://www.thedailystar.net/opinion/views/news/glaring-example-government-intrusion-3226151"
+  "url": "https://www.thedailystar.net/opinion/views/news/glaring-example-government-intrusion-3226151",
+  "topic": "technology"
  },
  {
   "outlet": "Prothom Alo",
@@ -987,7 +1109,8 @@
   "kind": "press",
   "title": "বেকারদের জন্য নতুন চাকরি তৈরির দায়িত্ব কার",
   "date": "2023-01-17",
-  "url": "https://www.prothomalo.com/opinion/column/mxr1aif0dy"
+  "url": "https://www.prothomalo.com/opinion/column/mxr1aif0dy",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -995,7 +1118,8 @@
   "kind": "press",
   "title": "পরিবেশ প্রশ্নে উন্নয়ন দর্শনের ভঙ্গুরতা আর কত!",
   "date": "2023-01-14",
-  "url": "https://www.prothomalo.com/opinion/column/e2ncvirjiw"
+  "url": "https://www.prothomalo.com/opinion/column/e2ncvirjiw",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1003,7 +1127,8 @@
   "kind": "press",
   "title": "ডিজিটাল বিপ্লবের বাস্তবতা বনাম স্মার্ট বাংলাদেশের রূপকথা",
   "date": "2023-01-09",
-  "url": "https://www.prothomalo.com/opinion/column/hvglm1cwwm"
+  "url": "https://www.prothomalo.com/opinion/column/hvglm1cwwm",
+  "topic": "technology"
  },
  {
   "outlet": "Prothom Alo",
@@ -1011,7 +1136,8 @@
   "kind": "press",
   "title": "যেসব ঘটনা ও রেকর্ডে ২০২২ সালকে মনে রাখবে বাংলাদেশ",
   "date": "2022-12-31",
-  "url": "https://www.prothomalo.com/opinion/column/hhsu8vw5uv"
+  "url": "https://www.prothomalo.com/opinion/column/hhsu8vw5uv",
+  "topic": "economy"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -1020,7 +1146,8 @@
   "title": "মেট্রোরেল : শুধু আত্মতৃপ্তি নয় বরং ভবিষ্যতে তাকাতে হবে!",
   "date": "2022-12-31",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2022/12/31/metrorail-looking-for-future/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1028,7 +1155,8 @@
   "kind": "press",
   "title": "মেট্রোরেল: আত্মতৃপ্তির চেয়েও তাকাতে হবে ভবিষ্যতের দিকে",
   "date": "2022-12-29",
-  "url": "https://www.prothomalo.com/opinion/column/xl75hu1w7j"
+  "url": "https://www.prothomalo.com/opinion/column/xl75hu1w7j",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1036,7 +1164,8 @@
   "kind": "press",
   "title": "বিএনপির রাষ্ট্র ‘মেরামত’ রূপরেখায় কী আছে কী নেই",
   "date": "2022-12-21",
-  "url": "https://www.prothomalo.com/opinion/column/zb4xyrfev4"
+  "url": "https://www.prothomalo.com/opinion/column/zb4xyrfev4",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -1044,7 +1173,8 @@
   "kind": "press",
   "title": "ভবিষ্যৎ সবুজ বিদ্যুৎ পরিকল্পনা কোন পথে?",
   "date": "2022-12-15",
-  "url": "https://www.prothomalo.com/opinion/column/m8x4vr6oe6"
+  "url": "https://www.prothomalo.com/opinion/column/m8x4vr6oe6",
+  "topic": "energy"
  },
  {
   "outlet": "The Daily Star",
@@ -1052,7 +1182,8 @@
   "kind": "press",
   "title": "How far have we progressed in our green energy goal?",
   "date": "2022-12-15",
-  "url": "https://www.thedailystar.net/opinion/views/news/how-far-have-we-progressed-our-green-energy-goal-3196991"
+  "url": "https://www.thedailystar.net/opinion/views/news/how-far-have-we-progressed-our-green-energy-goal-3196991",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1060,7 +1191,8 @@
   "kind": "press",
   "title": "‘জামায়াতমুক্ত’ করার রাজনৈতিক প্রকল্প যে পরিণতি পেল",
   "date": "2022-12-08",
-  "url": "https://www.prothomalo.com/opinion/column/0cny8abl3n"
+  "url": "https://www.prothomalo.com/opinion/column/0cny8abl3n",
+  "topic": "politics"
  },
  {
   "outlet": "The Daily Star",
@@ -1068,7 +1200,8 @@
   "kind": "press",
   "title": "The rise and fall of Islami Bank",
   "date": "2022-12-06",
-  "url": "https://www.thedailystar.net/opinion/views/news/the-rise-and-fall-islami-bank-3189046"
+  "url": "https://www.thedailystar.net/opinion/views/news/the-rise-and-fall-islami-bank-3189046",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1076,7 +1209,8 @@
   "kind": "press",
   "title": "ব্যাংক ও ব্যবসায়ীরা নিজের ভবিষ্যতই চুরি করছেন",
   "date": "2022-11-30",
-  "url": "https://www.prothomalo.com/opinion/column/torss4p6ip"
+  "url": "https://www.prothomalo.com/opinion/column/torss4p6ip",
+  "topic": "economy"
  },
  {
   "outlet": "The Business Standard Bangla",
@@ -1084,7 +1218,8 @@
   "kind": "press",
   "title": "কাতার বিশ্বকাপ ও পাশ্চাত্য মিডিয়া হেজেমনির ওরিয়েন্টালিস্ট পাঠ!",
   "date": "2022-11-24",
-  "url": "https://www.tbsnews.net/bangla/%E0%A6%AE%E0%A6%A4%E0%A6%BE%E0%A6%AE%E0%A6%A4/news-details-121306"
+  "url": "https://www.tbsnews.net/bangla/%E0%A6%AE%E0%A6%A4%E0%A6%BE%E0%A6%AE%E0%A6%A4/news-details-121306",
+  "topic": "society"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -1093,7 +1228,8 @@
   "title": "ব্যাংকিং ব্যবস্থার ওপর আস্থার সঙ্কট যেন অনিবার্য হয়ে উঠেছিল!",
   "date": "2022-11-23",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2022/11/23/bangking-system-in-bangladesh/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1101,7 +1237,8 @@
   "kind": "press",
   "title": "আমানত-সঞ্চয়ে ঝুঁকির ভয়, নাকি ব্যাংকের ওপর আস্থার সংকট",
   "date": "2022-11-21",
-  "url": "https://www.prothomalo.com/opinion/column/zt90h5b3cb"
+  "url": "https://www.prothomalo.com/opinion/column/zt90h5b3cb",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1109,7 +1246,8 @@
   "kind": "press",
   "title": "বর্তমান পরিস্থিতিতে সঞ্চয়ের টাকা মানুষ কোথায় রাখবে",
   "date": "2022-11-16",
-  "url": "https://www.prothomalo.com/opinion/coxdfjga8y"
+  "url": "https://www.prothomalo.com/opinion/coxdfjga8y",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1117,7 +1255,8 @@
   "kind": "press",
   "title": "আইএমএফের দরকারি কিন্তু অপ্রীতিকর শর্ত সরকার মানতে পারবে কি?",
   "date": "2022-11-08",
-  "url": "https://www.prothomalo.com/opinion/column/irhhadg1sw"
+  "url": "https://www.prothomalo.com/opinion/column/irhhadg1sw",
+  "topic": "economy"
  },
  {
   "outlet": "The Business Standard",
@@ -1125,7 +1264,8 @@
   "kind": "press",
   "title": "The short, medium, and long-term solution to the power crisis",
   "date": "2022-11-03",
-  "url": "https://www.tbsnews.net/thoughts/short-medium-and-long-term-solution-power-crisis-524838"
+  "url": "https://www.tbsnews.net/thoughts/short-medium-and-long-term-solution-power-crisis-524838",
+  "topic": "energy"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -1134,7 +1274,8 @@
   "title": "রিজার্ভ সংকটের প্রকৃতি এবং আগাম দুর্ভিক্ষ ঘোষণার রাজনীতি!",
   "date": "2022-11-01",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2022/11/01/nature-of-reserve-crisis-and-politics-of-declaring-famine/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1142,7 +1283,8 @@
   "kind": "press",
   "title": "রিজার্ভ কমার দায় ও দুর্ভিক্ষের আগাম ঘোষণা",
   "date": "2022-10-30",
-  "url": "https://www.prothomalo.com/opinion/column/2coyrtmy30"
+  "url": "https://www.prothomalo.com/opinion/column/2coyrtmy30",
+  "topic": "economy"
  },
  {
   "outlet": "Engineer's Diary",
@@ -1150,7 +1292,8 @@
   "kind": "blog",
   "title": "পায়রা বন্দর নয়, আপনার সিদ্ধান্তই রিজার্ভ খেয়েছে",
   "date": "2022-10-28",
-  "url": "https://engineerdiary.com/payra-port-reserve/"
+  "url": "https://engineerdiary.com/payra-port-reserve/",
+  "topic": "economy"
  },
  {
   "outlet": "The Daily Star Bangla",
@@ -1158,7 +1301,8 @@
   "kind": "press",
   "title": "বিদ্যুৎ-জ্বালানি সংকটের স্বল্প, মধ্য ও দীর্ঘমেয়াদি সমাধান",
   "date": "2022-10-27",
-  "url": "https://bangla.thedailystar.net/opinion/views/news-409271"
+  "url": "https://bangla.thedailystar.net/opinion/views/news-409271",
+  "topic": "energy"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -1166,7 +1310,8 @@
   "kind": "blog",
   "title": "ষ্টুপিডদের অর্থনীতির কাজ কারবার দেখেন!",
   "date": "2022-10-24",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30342053"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30342053",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1174,7 +1319,8 @@
   "kind": "press",
   "title": "পরিবহনশ্রমিকদের ‘অমানবিক’ করে তোলার প্রক্রিয়া কবে বন্ধ হবে",
   "date": "2022-10-22",
-  "url": "https://www.prothomalo.com/opinion/column/vx65tjbot7"
+  "url": "https://www.prothomalo.com/opinion/column/vx65tjbot7",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1182,7 +1328,8 @@
   "kind": "press",
   "title": "যা ভাবা হচ্ছে বিদ্যুৎ পরিস্থিতি তার চেয়েও খারাপ",
   "date": "2022-10-16",
-  "url": "https://www.prothomalo.com/opinion/column/7vh4hxjiox"
+  "url": "https://www.prothomalo.com/opinion/column/7vh4hxjiox",
+  "topic": "energy"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -1191,7 +1338,8 @@
   "title": "জাতীয় বিদ্যুৎ গ্রিডে বিপর্যয় ঘটলো কেন?",
   "date": "2022-10-16",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2022/10/16/national-grid-failure/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "energy"
  },
  {
   "outlet": "Engineer's Diary",
@@ -1199,7 +1347,8 @@
   "kind": "blog",
   "title": "দৃশ্যমান সংকটের চেয়েও বিদ্যুৎ খাতের বাস্তব সংকটের গভীরতা অনেক বেশি",
   "date": "2022-10-13",
-  "url": "https://engineerdiary.com/electricity-crisis/"
+  "url": "https://engineerdiary.com/electricity-crisis/",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1207,7 +1356,8 @@
   "kind": "press",
   "title": "জাতীয় বিদ্যুৎ গ্রিড বিপর্যয়ের নেপথ্য কারণ কী?",
   "date": "2022-10-06",
-  "url": "https://www.prothomalo.com/opinion/column/9cbxq69agb"
+  "url": "https://www.prothomalo.com/opinion/column/9cbxq69agb",
+  "topic": "energy"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -1215,7 +1365,8 @@
   "kind": "blog",
   "title": "ডিজিটাল বিপ্লবের সুফল হারাল কোথায়?",
   "date": "2022-10-06",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30341432"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30341432",
+  "topic": "technology"
  },
  {
   "outlet": "Forum for Bangladesh Studies",
@@ -1224,7 +1375,8 @@
   "title": "রোহিঙ্গা প্রত্যাবাসন ও আরাকান বিচ্ছিন্নতার প্রশ্নে বাংলাদেশের জাতীয় কৌশলগত অবস্থান কী?",
   "date": "2022-10-05",
   "url": "https://web.archive.org/web/2024/https://forumbangladeshstudies.com/2022/10/05/%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%93-%E0%A6%86/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "foreign"
  },
  {
   "outlet": "Prothom Alo",
@@ -1232,7 +1384,8 @@
   "kind": "press",
   "title": "নদীমাতৃক দেশে নৌপথ কেন অনিরাপদ ও যাত্রী সুরক্ষাহীন?",
   "date": "2022-10-02",
-  "url": "https://www.prothomalo.com/opinion/column/593e6wsi21"
+  "url": "https://www.prothomalo.com/opinion/column/593e6wsi21",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1240,7 +1393,8 @@
   "kind": "press",
   "title": "আরাকান প্রশ্নে বাংলাদেশের জাতীয় কৌশলগত অবস্থান কী?",
   "date": "2022-09-23",
-  "url": "https://www.prothomalo.com/opinion/column/i5bvveib6z"
+  "url": "https://www.prothomalo.com/opinion/column/i5bvveib6z",
+  "topic": "foreign"
  },
  {
   "outlet": "Prothom Alo",
@@ -1248,7 +1402,8 @@
   "kind": "press",
   "title": "সুষ্ঠু ভোটে ইভিএমের নয়টি চ্যালেঞ্জ",
   "date": "2022-09-09",
-  "url": "https://www.prothomalo.com/politics/i2iq3m2dqw"
+  "url": "https://www.prothomalo.com/politics/i2iq3m2dqw",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -1256,7 +1411,8 @@
   "kind": "press",
   "title": "বিশ্বে জ্বালানির দাম কমছে, এখানে বাড়ানোর যুক্তি কী",
   "date": "2022-08-12",
-  "url": "https://www.prothomalo.com/opinion/column/zal44qn3yg"
+  "url": "https://www.prothomalo.com/opinion/column/zal44qn3yg",
+  "topic": "energy"
  },
  {
   "outlet": "Share Biz",
@@ -1265,7 +1421,8 @@
   "title": "হুন্ডি বন্ধের উপায় কী?",
   "date": "2022-08-05",
   "url": "https://web.archive.org/web/2024/https://sharebiz.net/%E0%A6%B9%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%95%E0%A7%80/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1273,7 +1430,8 @@
   "kind": "press",
   "title": "হুন্ডি বন্ধের পথ কী",
   "date": "2022-08-05",
-  "url": "https://www.prothomalo.com/opinion/column/lik2emmt4g"
+  "url": "https://www.prothomalo.com/opinion/column/lik2emmt4g",
+  "topic": "economy"
  },
  {
   "outlet": "The Business Standard",
@@ -1281,7 +1439,8 @@
   "kind": "press",
   "title": "Can regulatory decisions mend an economic crisis that has political dimensions?",
   "date": "2022-08-01",
-  "url": "https://www.tbsnews.net/thoughts/can-regulatory-decisions-mend-economic-crisis-has-political-dimensions-469090"
+  "url": "https://www.tbsnews.net/thoughts/can-regulatory-decisions-mend-economic-crisis-has-political-dimensions-469090",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1289,7 +1448,8 @@
   "kind": "press",
   "title": "আমদানি কমালে ডলার বাঁচবে, রপ্তানি বাঁচবে কি?",
   "date": "2022-07-25",
-  "url": "https://www.prothomalo.com/opinion/column/u5i9zgf0bg"
+  "url": "https://www.prothomalo.com/opinion/column/u5i9zgf0bg",
+  "topic": "economy"
  },
  {
   "outlet": "The Daily Star",
@@ -1297,7 +1457,8 @@
   "kind": "press",
   "title": "Regulatory moves target private sector, not public sector",
   "date": "2022-07-22",
-  "url": "https://www.thedailystar.net/business/economy/news/regulatory-moves-target-private-sector-not-public-sector-3076516"
+  "url": "https://www.thedailystar.net/business/economy/news/regulatory-moves-target-private-sector-not-public-sector-3076516",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1305,7 +1466,8 @@
   "kind": "press",
   "title": "ভারতের সঙ্গে রুপিতে বাণিজ্য কতটা বাস্তবসম্মত",
   "date": "2022-07-18",
-  "url": "https://www.prothomalo.com/opinion/column/pr8afwl43x"
+  "url": "https://www.prothomalo.com/opinion/column/pr8afwl43x",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo English",
@@ -1313,7 +1475,8 @@
   "kind": "press",
   "title": "How pragmatic is trading with India in rupees?",
   "date": "2022-07-18",
-  "url": "https://en.prothomalo.com/opinion/ygrn6bjl0c"
+  "url": "https://en.prothomalo.com/opinion/ygrn6bjl0c",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1321,7 +1484,8 @@
   "kind": "press",
   "title": "মোটরসাইকেলের অতি ব্যবহার গণপরিবহনের ব্যর্থতার প্রমাণ নয় কি",
   "date": "2022-07-06",
-  "url": "https://www.prothomalo.com/opinion/column/মোটরসাইকেলের-অতি-ব্যবহার-গণপরিবহনের-ব্যর্থতার-প্রমাণ-নয়-কি"
+  "url": "https://www.prothomalo.com/opinion/column/মোটরসাইকেলের-অতি-ব্যবহার-গণপরিবহনের-ব্যর্থতার-প্রমাণ-নয়-কি",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1329,7 +1493,8 @@
   "kind": "press",
   "title": "উন্নয়ন ও দুর্যোগ ব্যবস্থাপনার ভুল দর্শনের ফাঁদে বাংলাদেশ",
   "date": "2022-06-21",
-  "url": "https://www.prothomalo.com/opinion/column/উন্নয়ন-ও-দুর্যোগ-ব্যবস্থাপনার-ভুল-দর্শনের-ফাঁদে-বাংলাদেশ"
+  "url": "https://www.prothomalo.com/opinion/column/উন্নয়ন-ও-দুর্যোগ-ব্যবস্থাপনার-ভুল-দর্শনের-ফাঁদে-বাংলাদেশ",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1337,7 +1502,8 @@
   "kind": "press",
   "title": "মূল্যস্ফীতি নিয়ন্ত্রণে জোর, অথচ বাজেট মূল্যস্ফীতি সহায়ক",
   "date": "2022-06-16",
-  "url": "https://www.prothomalo.com/opinion/column/মূল্যস্ফীতি-নিয়ন্ত্রণে-জোর-অথচ-বাজেট-মূল্যস্ফীতি-সহায়ক"
+  "url": "https://www.prothomalo.com/opinion/column/মূল্যস্ফীতি-নিয়ন্ত্রণে-জোর-অথচ-বাজেট-মূল্যস্ফীতি-সহায়ক",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1345,7 +1511,8 @@
   "kind": "press",
   "title": "ভারত হয়ে রাশিয়ার তেল কেনায় কৌশলী হতে হবে",
   "date": "2022-06-03",
-  "url": "https://www.prothomalo.com/opinion/column/ভারত-হয়ে-রাশিয়ার-তেল-কেনায়-কৌশলী-হতে-হবে"
+  "url": "https://www.prothomalo.com/opinion/column/ভারত-হয়ে-রাশিয়ার-তেল-কেনায়-কৌশলী-হতে-হবে",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1353,7 +1520,8 @@
   "kind": "press",
   "title": "ইভিএম: রাজনৈতিক সংকটের সমাধান কারিগরি পথে নেই",
   "date": "2022-05-31",
-  "url": "https://www.prothomalo.com/opinion/column/ইভিএম-রাজনৈতিক-সংকটের-সমাধান-কারিগরি-পথে-নেই"
+  "url": "https://www.prothomalo.com/opinion/column/ইভিএম-রাজনৈতিক-সংকটের-সমাধান-কারিগরি-পথে-নেই",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -1361,7 +1529,8 @@
   "kind": "press",
   "title": "শিক্ষিত বেকার বনাম প্রকৃত বেকারের সংখ্যা: ‘জাতীয় কর্মসংস্থান কৌশল’ আছে কি",
   "date": "2022-05-26",
-  "url": "https://www.prothomalo.com/opinion/column/শিক্ষিত-বেকার-বনাম-প্রকৃত-বেকারের-সংখ্যা-জাতীয়-কর্মসংস্থান-কৌশল-আছে-কি"
+  "url": "https://www.prothomalo.com/opinion/column/শিক্ষিত-বেকার-বনাম-প্রকৃত-বেকারের-সংখ্যা-জাতীয়-কর্মসংস্থান-কৌশল-আছে-কি",
+  "topic": "society"
  },
  {
   "outlet": "The Business Standard",
@@ -1369,7 +1538,8 @@
   "kind": "press",
   "title": "What really drives our low tax-to-GDP ratio!",
   "date": "2022-05-22",
-  "url": "https://www.tbsnews.net/thoughts/what-really-drives-our-low-tax-gdp-ratio-424486"
+  "url": "https://www.tbsnews.net/thoughts/what-really-drives-our-low-tax-gdp-ratio-424486",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1377,7 +1547,8 @@
   "kind": "press",
   "title": "জলবিদ্যুৎ আমদানির স্বার্থে ব্রহ্মপুত্র-যমুনাকে বিসর্জন নয়",
   "date": "2022-05-20",
-  "url": "https://www.prothomalo.com/bangladesh/environment/জলবিদ্যুৎ-আমদানির-স্বার্থে-ব্রহ্মপুত্র-যমুনাকে-বিসর্জন-নয়-2"
+  "url": "https://www.prothomalo.com/bangladesh/environment/জলবিদ্যুৎ-আমদানির-স্বার্থে-ব্রহ্মপুত্র-যমুনাকে-বিসর্জন-নয়-2",
+  "topic": "environment"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -1385,7 +1556,8 @@
   "kind": "blog",
   "title": "জলবিদ্যুৎ আমদানির স্বার্থে ব্রহ্মপুত্র-যমুনাকে বিসর্জন নয়",
   "date": "2022-05-20",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30335945"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30335945",
+  "topic": "environment"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -1393,7 +1565,8 @@
   "kind": "blog",
   "title": "ডলার সংকট নিয়ে তাৎক্ষণিক আলাপ",
   "date": "2022-05-18",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30335849"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30335849",
+  "topic": "economy"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -1401,7 +1574,8 @@
   "kind": "blog",
   "title": "সংকট কি? শুধু শ্রীলংকা হওয়াকেই সংকট বলে?",
   "date": "2022-05-18",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30335848"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30335848",
+  "topic": "economy"
  },
  {
   "outlet": "The Business Standard",
@@ -1409,7 +1583,8 @@
   "kind": "press",
   "title": "Will the Bangladeshi mega projects pay off expected benefits?",
   "date": "2022-05-10",
-  "url": "https://www.tbsnews.net/thoughts/will-bangladeshi-mega-projects-pay-expected-benefits-416574"
+  "url": "https://www.tbsnews.net/thoughts/will-bangladeshi-mega-projects-pay-expected-benefits-416574",
+  "topic": "environment"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -1417,7 +1592,8 @@
   "kind": "blog",
   "title": "উগান্ডার রাণী পক্ষ বনাম শ্রীলংকার রাজাপক্ষ",
   "date": "2022-05-10",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30335533"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30335533",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1425,7 +1601,8 @@
   "kind": "press",
   "title": "পদ্মা সেতুর টোল আর মেট্রোরেলের ভাড়া বেশি হলে সমস্যা কী?",
   "date": "2022-05-04",
-  "url": "https://www.prothomalo.com/opinion/column/পদ্মা-সেতুর-টোল-আর-মেট্রোরেলের-ভাড়া-বেশি-হলে-সমস্যা-কী"
+  "url": "https://www.prothomalo.com/opinion/column/পদ্মা-সেতুর-টোল-আর-মেট্রোরেলের-ভাড়া-বেশি-হলে-সমস্যা-কী",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo English",
@@ -1433,7 +1610,8 @@
   "kind": "press",
   "title": "Padma Bridge and Metrorail: High toll, fare to hit travellers and development",
   "date": "2022-05-04",
-  "url": "https://en.prothomalo.com/opinion/op-ed/problems-of-high-toll-for-padma-bridge-and-high-fare-for-metrorail"
+  "url": "https://en.prothomalo.com/opinion/op-ed/problems-of-high-toll-for-padma-bridge-and-high-fare-for-metrorail",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1441,7 +1619,8 @@
   "kind": "press",
   "title": "পদ্মা সেতু, রূপপুর বা পাতাল রেল থেকে প্রত্যাশিত ফলাফল আসবে কি?",
   "date": "2022-04-29",
-  "url": "https://www.prothomalo.com/opinion/column/পদ্মা-সেতু-রূপপুর-বা-পাতাল-রেল-থেকে-প্রত্যাশিত-ফলাফল-আসবে-কি"
+  "url": "https://www.prothomalo.com/opinion/column/পদ্মা-সেতু-রূপপুর-বা-পাতাল-রেল-থেকে-প্রত্যাশিত-ফলাফল-আসবে-কি",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1449,7 +1628,8 @@
   "kind": "press",
   "title": "নানা চুক্তির প্রস্তাব কি নতুন খড়্গ, নাকি সম্ভাবনা",
   "date": "2022-04-26",
-  "url": "https://www.prothomalo.com/opinion/column/নানা-চুক্তির-প্রস্তাব-কি-নতুন-খড়্গ-নাকি-সম্ভাবনা-2"
+  "url": "https://www.prothomalo.com/opinion/column/নানা-চুক্তির-প্রস্তাব-কি-নতুন-খড়্গ-নাকি-সম্ভাবনা-2",
+  "topic": "foreign"
  },
  {
   "outlet": "Prothom Alo",
@@ -1457,7 +1637,8 @@
   "kind": "press",
   "title": "এত কম কর–জিডিপি অনুপাতের আসল রহস্য কী",
   "date": "2022-04-22",
-  "url": "https://www.prothomalo.com/opinion/column/এত-কম-করজিডিপি-অনুপাতের-আসল-রহস্য-কী"
+  "url": "https://www.prothomalo.com/opinion/column/এত-কম-করজিডিপি-অনুপাতের-আসল-রহস্য-কী",
+  "topic": "economy"
  },
  {
   "outlet": "Engineer's Diary",
@@ -1465,7 +1646,8 @@
   "kind": "blog",
   "title": "পদ্মা সেতুর পুরো সুফল পেতে যা করতে হবে!",
   "date": "2022-04-18",
-  "url": "https://engineerdiary.com/best-use-of-padma-bridge/"
+  "url": "https://engineerdiary.com/best-use-of-padma-bridge/",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1473,7 +1655,8 @@
   "kind": "press",
   "title": "শিক্ষা সংস্কারের সম্ভাব্য মডেল কেমন হতে পারে",
   "date": "2022-04-04",
-  "url": "https://www.prothomalo.com/opinion/column/শিক্ষা-সংস্কারের-সম্ভাব্য-মডেল-কেমন-হতে-পারে"
+  "url": "https://www.prothomalo.com/opinion/column/শিক্ষা-সংস্কারের-সম্ভাব্য-মডেল-কেমন-হতে-পারে",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -1481,7 +1664,8 @@
   "kind": "press",
   "title": "মেগাপ্রকল্প ছাড়াই যেভাবে ঢাকার যানজট দূর করা সম্ভব",
   "date": "2022-04-02",
-  "url": "https://www.prothomalo.com/opinion/column/মেগাপ্রকল্প-ছাড়াই-যেভাবে-ঢাকার-যানজট-দূর-করা-সম্ভব"
+  "url": "https://www.prothomalo.com/opinion/column/মেগাপ্রকল্প-ছাড়াই-যেভাবে-ঢাকার-যানজট-দূর-করা-সম্ভব",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1489,7 +1673,8 @@
   "kind": "press",
   "title": "বাংলাদেশের স্বার্থের শিবির কোনটি",
   "date": "2022-03-23",
-  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশের-স্বার্থের-শিবির-কোনটি"
+  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশের-স্বার্থের-শিবির-কোনটি",
+  "topic": "foreign"
  },
  {
   "outlet": "Prothom Alo",
@@ -1497,7 +1682,8 @@
   "kind": "press",
   "title": "ইউক্রেনে রাশিয়ার আগ্রাসন বাংলাদেশের অর্থনীতিতে প্রভাব ফেলবে",
   "date": "2022-02-26",
-  "url": "https://www.prothomalo.com/opinion/column/ইউক্রেনে-রাশিয়ার-আগ্রাসন-বাংলাদেশের-অর্থনীতিতে-প্রভাব-ফেলবে"
+  "url": "https://www.prothomalo.com/opinion/column/ইউক্রেনে-রাশিয়ার-আগ্রাসন-বাংলাদেশের-অর্থনীতিতে-প্রভাব-ফেলবে",
+  "topic": "economy"
  },
  {
   "outlet": "Somewhere in Blog",
@@ -1505,7 +1691,8 @@
   "kind": "blog",
   "title": "এক নজরে নতুন বই 'অপ্রতিরোধ্য উন্নয়নের অভাবনীয় কথামালা'র সুচীপত্র (কনটেন্ট)!",
   "date": "2022-02-20",
-  "url": "https://www.somewhereinblog.net/blog/fateee/30332286"
+  "url": "https://www.somewhereinblog.net/blog/fateee/30332286",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1513,7 +1700,8 @@
   "kind": "press",
   "title": "জনসংখ্যা, মাথাপিছু আয় ও প্রবৃদ্ধিতে কেন এই ‘তথ্য বিস্ময়’",
   "date": "2022-02-15",
-  "url": "https://www.prothomalo.com/opinion/column/জনসংখ্যা-মাথাপিছু-আয়-ও-প্রবৃদ্ধিতে-কেন-এই-তথ্য-বিস্ময়"
+  "url": "https://www.prothomalo.com/opinion/column/জনসংখ্যা-মাথাপিছু-আয়-ও-প্রবৃদ্ধিতে-কেন-এই-তথ্য-বিস্ময়",
+  "topic": "economy"
  },
  {
   "outlet": "The Business Standard",
@@ -1521,7 +1709,8 @@
   "kind": "press",
   "title": "Will the metrorail solve Dhaka’s traffic jams?",
   "date": "2022-01-17",
-  "url": "https://www.tbsnews.net/thoughts/will-metrorail-solve-dhakas-traffic-jams-358480"
+  "url": "https://www.tbsnews.net/thoughts/will-metrorail-solve-dhakas-traffic-jams-358480",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1529,7 +1718,8 @@
   "kind": "press",
   "title": "মেট্রোরেল কি অসহনীয় যানজট ও বিশৃঙ্খল গণপরিবহনব্যবস্থা থেকে মুক্তি দেবে?",
   "date": "2022-01-12",
-  "url": "https://www.prothomalo.com/opinion/column/মেট্রোরেল-কি-অসহনীয়-যানজট-ও-বিশৃঙ্খল-গণপরিবহনব্যবস্থা-থেকে-মুক্তি-দেবে"
+  "url": "https://www.prothomalo.com/opinion/column/মেট্রোরেল-কি-অসহনীয়-যানজট-ও-বিশৃঙ্খল-গণপরিবহনব্যবস্থা-থেকে-মুক্তি-দেবে",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1537,7 +1727,8 @@
   "kind": "press",
   "title": "আন্তর্জাতিক সূচকগুলোতে ৫০ বছর বয়সী বাংলাদেশের অবস্থান কোথায়?",
   "date": "2021-12-24",
-  "url": "https://www.prothomalo.com/opinion/column/আন্তর্জাতিক-সূচকগুলোতে-৫০-বছর-বয়সী-বাংলাদেশের-অবস্থান-কোথায়"
+  "url": "https://www.prothomalo.com/opinion/column/আন্তর্জাতিক-সূচকগুলোতে-৫০-বছর-বয়সী-বাংলাদেশের-অবস্থান-কোথায়",
+  "topic": "economy"
  },
  {
   "outlet": "Engineer's Diary",
@@ -1545,7 +1736,8 @@
   "kind": "blog",
   "title": "বুদ্ধিজীবীদের নার্সিংয়ে রাষ্ট্রের অবদান নিয়ে প্রশ্ন করতে হবে",
   "date": "2021-12-14",
-  "url": "https://engineerdiary.com/%e0%a6%ac%e0%a7%81%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%bf%e0%a6%9c%e0%a7%80%e0%a6%ac%e0%a7%80%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%a8%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%b8%e0%a6%bf%e0%a6%82%e0%a7%9f%e0%a7%87/"
+  "url": "https://engineerdiary.com/%e0%a6%ac%e0%a7%81%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%bf%e0%a6%9c%e0%a7%80%e0%a6%ac%e0%a7%80%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%a8%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%b8%e0%a6%bf%e0%a6%82%e0%a7%9f%e0%a7%87/",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -1553,7 +1745,8 @@
   "kind": "press",
   "title": "আইনই যখন ত্রুটিপূর্ণ, সড়কে মৃত্যুর মিছিল থামবে কী করে?",
   "date": "2021-11-27",
-  "url": "https://www.prothomalo.com/opinion/column/আইনই-যখন-ত্রুটিপূর্ণ-সড়কে-মৃত্যুর-মিছিল-থামবে-কী-করে"
+  "url": "https://www.prothomalo.com/opinion/column/আইনই-যখন-ত্রুটিপূর্ণ-সড়কে-মৃত্যুর-মিছিল-থামবে-কী-করে",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1561,7 +1754,8 @@
   "kind": "press",
   "title": "বিমানবন্দর, সমুদ্রবন্দর ও রেলপথকে যে কারণে বেসরকারি খাতে দেওয়া যাবে না",
   "date": "2021-11-16",
-  "url": "https://www.prothomalo.com/opinion/column/বিমানবন্দর-সমুদ্রবন্দর-ও-রেলপথকে-যে-কারণে-বেসরকারি-খাতে-দেওয়া-যাবে-না"
+  "url": "https://www.prothomalo.com/opinion/column/বিমানবন্দর-সমুদ্রবন্দর-ও-রেলপথকে-যে-কারণে-বেসরকারি-খাতে-দেওয়া-যাবে-না",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1569,7 +1763,8 @@
   "kind": "press",
   "title": "সংবাদমাধ্যম কতটা ‘গণমাধ্যম’ হতে পেরেছে?",
   "date": "2021-11-09",
-  "url": "https://www.prothomalo.com/opinion/column/সংবাদমাধ্যম-কতটা-গণমাধ্যম-হতে-পেরেছে"
+  "url": "https://www.prothomalo.com/opinion/column/সংবাদমাধ্যম-কতটা-গণমাধ্যম-হতে-পেরেছে",
+  "topic": "politics"
  },
  {
   "outlet": "The Business Standard",
@@ -1577,7 +1772,8 @@
   "kind": "press",
   "title": "Why can’t 40,000cr profit make up for 5 months of losses?",
   "date": "2021-11-08",
-  "url": "https://www.tbsnews.net/features/panorama/why-cant-40000cr-profit-make-5-months-losses-326731"
+  "url": "https://www.tbsnews.net/features/panorama/why-cant-40000cr-profit-make-5-months-losses-326731",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1585,7 +1781,8 @@
   "kind": "press",
   "title": "৪০ হাজার কোটি টাকা মুনাফা করেও জ্বালানি তেলের মূল্যবৃদ্ধি কেন?",
   "date": "2021-11-06",
-  "url": "https://www.prothomalo.com/opinion/column/৪০-হাজার-কোটি-টাকা-মুনাফা-করেও-জ্বালানি-তেলের-মূল্যবৃদ্ধি-কেন"
+  "url": "https://www.prothomalo.com/opinion/column/৪০-হাজার-কোটি-টাকা-মুনাফা-করেও-জ্বালানি-তেলের-মূল্যবৃদ্ধি-কেন",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1593,7 +1790,8 @@
   "kind": "press",
   "title": "বেশি ভাত খাওয়া, মাথাপিছু ক্যালরি এবং খাদ্যনিরাপত্তার ঝুঁকি",
   "date": "2021-11-03",
-  "url": "https://www.prothomalo.com/opinion/column/বেশি-ভাত-খাওয়া-মাথাপিছু-ক্যালরি-এবং-খাদ্যনিরাপত্তার-ঝুঁকি"
+  "url": "https://www.prothomalo.com/opinion/column/বেশি-ভাত-খাওয়া-মাথাপিছু-ক্যালরি-এবং-খাদ্যনিরাপত্তার-ঝুঁকি",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1601,7 +1799,8 @@
   "kind": "press",
   "title": "খেলাধুলার সাফল্য কি হাওয়া থেকে আসবে",
   "date": "2021-10-28",
-  "url": "https://www.prothomalo.com/opinion/column/খেলাধুলার-সাফল্য-কি-হাওয়া-থেকে-আসবে"
+  "url": "https://www.prothomalo.com/opinion/column/খেলাধুলার-সাফল্য-কি-হাওয়া-থেকে-আসবে",
+  "topic": "society"
  },
  {
   "outlet": "The Business Standard",
@@ -1609,7 +1808,8 @@
   "kind": "press",
   "title": "Finding a legitimate route to creating wealth",
   "date": "2021-10-10",
-  "url": "https://www.tbsnews.net/features/panorama/finding-legitimate-route-creating-wealth-313882"
+  "url": "https://www.tbsnews.net/features/panorama/finding-legitimate-route-creating-wealth-313882",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1617,7 +1817,8 @@
   "kind": "press",
   "title": "মোটিভেশনের গল্প বিক্রি ও শর্টকাটে বড়লোক হওয়ার ফাঁদ",
   "date": "2021-10-08",
-  "url": "https://www.prothomalo.com/opinion/column/মোটিভেশনের-গল্প-বিক্রি-ও-শর্টকাটে-বড়লোক-হওয়ার-ফাঁদ"
+  "url": "https://www.prothomalo.com/opinion/column/মোটিভেশনের-গল্প-বিক্রি-ও-শর্টকাটে-বড়লোক-হওয়ার-ফাঁদ",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -1625,7 +1826,8 @@
   "kind": "press",
   "title": "জাদুঘরে রাখার উপযোগী তেলচালিত রেল এখনো কেন?",
   "date": "2021-09-12",
-  "url": "https://www.prothomalo.com/opinion/column/জাদুঘরে-রাখার-উপযোগী-তেলচালিত-রেল-এখনো-কেন"
+  "url": "https://www.prothomalo.com/opinion/column/জাদুঘরে-রাখার-উপযোগী-তেলচালিত-রেল-এখনো-কেন",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1633,7 +1835,8 @@
   "kind": "press",
   "title": "এই প্রবৃদ্ধি কি উন্নয়ন, নাকি অবনমন",
   "date": "2021-08-29",
-  "url": "https://www.prothomalo.com/opinion/column/এই-প্রবৃদ্ধি-উন্নয়ন-নয়-এটি-অবনমন"
+  "url": "https://www.prothomalo.com/opinion/column/এই-প্রবৃদ্ধি-উন্নয়ন-নয়-এটি-অবনমন",
+  "topic": "economy"
  },
  {
   "outlet": "The Business Standard",
@@ -1641,7 +1844,8 @@
   "kind": "press",
   "title": "How Bangladesh can engage in Afghan social development",
   "date": "2021-08-06",
-  "url": "https://www.tbsnews.net/features/panorama/how-bangladesh-can-engage-afghan-social-development-284317"
+  "url": "https://www.tbsnews.net/features/panorama/how-bangladesh-can-engage-afghan-social-development-284317",
+  "topic": "foreign"
  },
  {
   "outlet": "Prothom Alo",
@@ -1649,7 +1853,8 @@
   "kind": "press",
   "title": "মোবাইল ইন্টারনেটের গতির এমন বেহাল দশা কেন",
   "date": "2021-08-01",
-  "url": "https://www.prothomalo.com/opinion/মোবাইল-ইন্টারনেটের-গতির-এমন-বেহাল-দশা-কেন"
+  "url": "https://www.prothomalo.com/opinion/মোবাইল-ইন্টারনেটের-গতির-এমন-বেহাল-দশা-কেন",
+  "topic": "technology"
  },
  {
   "outlet": "Prothom Alo",
@@ -1657,7 +1862,8 @@
   "kind": "press",
   "title": "অগ্নিকাণ্ডে জীবনহানি ঠেকানো যাচ্ছে না কেন?",
   "date": "2021-07-10",
-  "url": "https://www.prothomalo.com/opinion/column/যে-কারণে-অগ্নিকাণ্ডে-জীবনহানি-ঠেকাতে-পারছি-না"
+  "url": "https://www.prothomalo.com/opinion/column/যে-কারণে-অগ্নিকাণ্ডে-জীবনহানি-ঠেকাতে-পারছি-না",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo English",
@@ -1665,7 +1871,8 @@
   "kind": "press",
   "title": "Why are politicians so powerless?",
   "date": "2021-07-09",
-  "url": "https://en.prothomalo.com/opinion/why-are-politicians-so-powerless"
+  "url": "https://en.prothomalo.com/opinion/why-are-politicians-so-powerless",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -1673,7 +1880,8 @@
   "kind": "press",
   "title": "রাজনীতিবিদেরা কেন ক্ষমতাহারা?",
   "date": "2021-07-08",
-  "url": "https://www.prothomalo.com/opinion/column/আমলার-কসরতে-নির্বাচনে-বিজয়ী-রাজনীতিবিদেরা-যখন-ক্ষমতাহারা"
+  "url": "https://www.prothomalo.com/opinion/column/আমলার-কসরতে-নির্বাচনে-বিজয়ী-রাজনীতিবিদেরা-যখন-ক্ষমতাহারা",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -1681,7 +1889,8 @@
   "kind": "press",
   "title": "‘মেড ইন বাংলাদেশ’ গাড়ির স্বপ্ন এবং বুলডোজারচাপা অটোরিকশা",
   "date": "2021-06-27",
-  "url": "https://www.prothomalo.com/opinion/column/মেড-ইন-বাংলাদেশ-গাড়ির-স্বপ্ন-এবং-বুলডোজারচাপা-অটোরিকশা"
+  "url": "https://www.prothomalo.com/opinion/column/মেড-ইন-বাংলাদেশ-গাড়ির-স্বপ্ন-এবং-বুলডোজারচাপা-অটোরিকশা",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1689,7 +1898,8 @@
   "kind": "press",
   "title": "বাজেট যেন অবাস্তব সংখ্যার গালভরা উপস্থাপনা",
   "date": "2021-06-09",
-  "url": "https://www.prothomalo.com/opinion/বাজেট-যেন-অবাস্তব-সংখ্যার-গালভরা-উপস্থাপনা"
+  "url": "https://www.prothomalo.com/opinion/বাজেট-যেন-অবাস্তব-সংখ্যার-গালভরা-উপস্থাপনা",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1697,7 +1907,8 @@
   "kind": "press",
   "title": "একপক্ষীয় বন্ধুত্ব বাংলাদেশের জন্য ‘বিলাসিতা’",
   "date": "2021-06-03",
-  "url": "https://www.prothomalo.com/opinion/একপক্ষীয়-বন্ধুত্ব-বাংলাদেশের-জন্য-বিলাসিতা-2"
+  "url": "https://www.prothomalo.com/opinion/একপক্ষীয়-বন্ধুত্ব-বাংলাদেশের-জন্য-বিলাসিতা-2",
+  "topic": "foreign"
  },
  {
   "outlet": "Engineer's Diary",
@@ -1705,7 +1916,8 @@
   "kind": "blog",
   "title": "বাটা লোকশান করার পেছনের কারণগুলো আমাদের জানতে দেয়া হয়না",
   "date": "2021-06-03",
-  "url": "https://engineerdiary.com/%e0%a6%ac%e0%a6%be%e0%a6%9f%e0%a6%be-%e0%a6%b2%e0%a7%8b%e0%a6%95%e0%a6%b6%e0%a6%be%e0%a6%a8-%e0%a6%95%e0%a6%b0%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%87%e0%a6%9b%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%95/"
+  "url": "https://engineerdiary.com/%e0%a6%ac%e0%a6%be%e0%a6%9f%e0%a6%be-%e0%a6%b2%e0%a7%8b%e0%a6%95%e0%a6%b6%e0%a6%be%e0%a6%a8-%e0%a6%95%e0%a6%b0%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%87%e0%a6%9b%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%95/",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1713,7 +1925,8 @@
   "kind": "press",
   "title": "বজ্রপাতে এত মৃত্যু, হুশ হচ্ছে কি",
   "date": "2021-05-24",
-  "url": "https://www.prothomalo.com/opinion/column/বজ্রপাতে-এত-মৃত্যু-হুশ-হচ্ছে-কি"
+  "url": "https://www.prothomalo.com/opinion/column/বজ্রপাতে-এত-মৃত্যু-হুশ-হচ্ছে-কি",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1721,7 +1934,8 @@
   "kind": "press",
   "title": "কৃষির উন্নয়ন হয়েছে কৃষকের হয়নি",
   "date": "2021-05-08",
-  "url": "https://www.prothomalo.com/opinion/column/কৃষির-উন্নয়ন-হয়েছে-কৃষকের-হয়নি"
+  "url": "https://www.prothomalo.com/opinion/column/কৃষির-উন্নয়ন-হয়েছে-কৃষকের-হয়নি",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1729,7 +1943,8 @@
   "kind": "press",
   "title": "ভারত-চীনের দিকে আর কত তাকিয়ে থাকব?",
   "date": "2021-05-05",
-  "url": "https://www.prothomalo.com/opinion/column/ভারত-চীনের-দিকে-আর-কত-তাকিয়ে-থাকব"
+  "url": "https://www.prothomalo.com/opinion/column/ভারত-চীনের-দিকে-আর-কত-তাকিয়ে-থাকব",
+  "topic": "foreign"
  },
  {
   "outlet": "Engineer's Diary",
@@ -1737,7 +1952,8 @@
   "kind": "blog",
   "title": "মমতা কেন তিস্তার পানি দিতে পারছেনা?",
   "date": "2021-05-02",
-  "url": "https://engineerdiary.com/%e0%a6%ae%e0%a6%ae%e0%a6%a4%e0%a6%be-%e0%a6%95%e0%a7%87%e0%a6%a8-%e0%a6%a4%e0%a6%bf%e0%a6%b8%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a6%be%e0%a6%a8%e0%a6%bf-%e0%a6%a6%e0%a6%bf%e0%a6%a4/"
+  "url": "https://engineerdiary.com/%e0%a6%ae%e0%a6%ae%e0%a6%a4%e0%a6%be-%e0%a6%95%e0%a7%87%e0%a6%a8-%e0%a6%a4%e0%a6%bf%e0%a6%b8%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a6%be%e0%a6%a8%e0%a6%bf-%e0%a6%a6%e0%a6%bf%e0%a6%a4/",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1745,7 +1961,8 @@
   "kind": "press",
   "title": "জীবন-জীবিকা একসঙ্গে বাঁচাতে পারলেই বাঁচবে দেশ",
   "date": "2021-04-24",
-  "url": "https://www.prothomalo.com/opinion/column/জীবন-জীবিকা-একসঙ্গে-বাঁচাতে-পারলেই-বাঁচবে-দেশ"
+  "url": "https://www.prothomalo.com/opinion/column/জীবন-জীবিকা-একসঙ্গে-বাঁচাতে-পারলেই-বাঁচবে-দেশ",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1753,7 +1970,8 @@
   "kind": "press",
   "title": "বিদ্যুৎ আমদানির কি আর দরকার আছে",
   "date": "2021-04-09",
-  "url": "https://www.prothomalo.com/opinion/column/বিদ্যুৎ-আমদানির-কি-আর-দরকার-আছে"
+  "url": "https://www.prothomalo.com/opinion/column/বিদ্যুৎ-আমদানির-কি-আর-দরকার-আছে",
+  "topic": "energy"
  },
  {
   "outlet": "Engineer's Diary",
@@ -1761,7 +1979,8 @@
   "kind": "blog",
   "title": "চাঁদ দেখা: যন্ত্র নয় বরং তন্ত্র মন্ত্র ঠিক করুন!",
   "date": "2021-03-11",
-  "url": "https://engineerdiary.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6-%e0%a6%a6%e0%a7%87%e0%a6%96%e0%a6%be-%e0%a6%af%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0-%e0%a6%a8%e0%a7%9f-%e0%a6%ac%e0%a6%b0%e0%a6%82-%e0%a6%a4%e0%a6%a8/"
+  "url": "https://engineerdiary.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6-%e0%a6%a6%e0%a7%87%e0%a6%96%e0%a6%be-%e0%a6%af%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0-%e0%a6%a8%e0%a7%9f-%e0%a6%ac%e0%a6%b0%e0%a6%82-%e0%a6%a4%e0%a6%a8/",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -1769,7 +1988,8 @@
   "kind": "press",
   "title": "ভর্তুকির চক্র থেকে বিদ্যুৎ খাতকে বের করার পরিকল্পনা কই?",
   "date": "2021-03-09",
-  "url": "https://www.prothomalo.com/opinion/column/ভর্তুকির-চক্র-থেকে-বিদ্যুৎ-খাতকে-বের-করার-পরিকল্পনা-কই"
+  "url": "https://www.prothomalo.com/opinion/column/ভর্তুকির-চক্র-থেকে-বিদ্যুৎ-খাতকে-বের-করার-পরিকল্পনা-কই",
+  "topic": "energy"
  },
  {
   "outlet": "Engineer's Diary",
@@ -1777,7 +1997,8 @@
   "kind": "blog",
   "title": "ডিজিটাল বিশ্বের রোল মডেল দেশটির ইন্টারনেট স্পিড র‍্যাংক যখন শেষ দিক থেকে ৫",
   "date": "2021-03-06",
-  "url": "https://engineerdiary.com/%e0%a6%a1%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%9f%e0%a6%be%e0%a6%b2-%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac%e0%a7%87%e0%a6%b0-%e0%a6%b0%e0%a7%8b%e0%a6%b2-%e0%a6%ae%e0%a6%a1%e0%a7%87%e0%a6%b2/"
+  "url": "https://engineerdiary.com/%e0%a6%a1%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%9f%e0%a6%be%e0%a6%b2-%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac%e0%a7%87%e0%a6%b0-%e0%a6%b0%e0%a7%8b%e0%a6%b2-%e0%a6%ae%e0%a6%a1%e0%a7%87%e0%a6%b2/",
+  "topic": "technology"
  },
  {
   "outlet": "Share Biz",
@@ -1786,7 +2007,8 @@
   "title": "বাংলা ভাষাকে এগিয়ে নেয়ার ভাবনা",
   "date": "2021-02-25",
   "url": "https://web.archive.org/web/2024/https://sharebiz.net/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%8F%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%B0/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -1794,7 +2016,8 @@
   "kind": "press",
   "title": "রাজনীতি যখন বিরাজনীতিকরণের খপ্পরে",
   "date": "2021-02-15",
-  "url": "https://www.prothomalo.com/opinion/column/রাজনীতি-যখন-বিরাজনীতিকরণের-খপ্পরে"
+  "url": "https://www.prothomalo.com/opinion/column/রাজনীতি-যখন-বিরাজনীতিকরণের-খপ্পরে",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -1802,7 +2025,8 @@
   "kind": "press",
   "title": "বাংলাদেশকে যাদের সঙ্গে কৌশলগত সমঝোতা করতে হবে",
   "date": "2021-02-02",
-  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশকে-যাদের-সঙ্গে-কৌশলগত-সমঝোতা-করতে-হবে"
+  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশকে-যাদের-সঙ্গে-কৌশলগত-সমঝোতা-করতে-হবে",
+  "topic": "foreign"
  },
  {
   "outlet": "Prothom Alo",
@@ -1810,7 +2034,8 @@
   "kind": "press",
   "title": "দারিদ্র্য কমাতে কি নতুন কৌশল দরকার?",
   "date": "2021-01-29",
-  "url": "https://www.prothomalo.com/opinion/column/দারিদ্র্য-কমাতে-কি-নতুন-কৌশল-দরকার"
+  "url": "https://www.prothomalo.com/opinion/column/দারিদ্র্য-কমাতে-কি-নতুন-কৌশল-দরকার",
+  "topic": "economy"
  },
  {
   "outlet": "Share Biz",
@@ -1819,7 +2044,8 @@
   "title": "বৈদেশিক মুদ্রার রিজার্ভ বাড়ছে কেন?",
   "date": "2021-01-25",
   "url": "https://web.archive.org/web/2024/https://sharebiz.net/%E0%A6%AC%E0%A7%88%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%95-%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD-2/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1827,7 +2053,8 @@
   "kind": "press",
   "title": "বাংলাদেশ–ভারতের অভিন্ন নদীগুলোর পানিবণ্টনে ন্যায্যতা চাই",
   "date": "2020-12-30",
-  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশভারতের-অভিন্ন-নদীগুলোর-পানিবণ্টনে-ন্যায্যতা-চাই"
+  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশভারতের-অভিন্ন-নদীগুলোর-পানিবণ্টনে-ন্যায্যতা-চাই",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1835,7 +2062,8 @@
   "kind": "press",
   "title": "পদ্মা সেতুর পুরো সুফল পেতে যা করতে হবে",
   "date": "2020-12-20",
-  "url": "https://www.prothomalo.com/opinion/column/পদ্মা-সেতুর-পুরো-সুফল-পেতে-যা-করতে-হবে"
+  "url": "https://www.prothomalo.com/opinion/column/পদ্মা-সেতুর-পুরো-সুফল-পেতে-যা-করতে-হবে",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1843,7 +2071,8 @@
   "kind": "press",
   "title": "বাংলাদেশের অভ্যুদয়কালে বিশ্ব অর্থনীতি কেমন ছিল",
   "date": "2020-12-16",
-  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশের-অভ্যুদয়কালে-বিশ্ব-অর্থনীতি-কেমন-ছিল"
+  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশের-অভ্যুদয়কালে-বিশ্ব-অর্থনীতি-কেমন-ছিল",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1851,7 +2080,8 @@
   "kind": "press",
   "title": "ক্ষুধা ও দারিদ্র্য বাড়ছে, থামানের নতুন কৌশল কোথায়?",
   "date": "2020-12-08",
-  "url": "https://www.prothomalo.com/opinion/column/ক্ষুধা-ও-দারিদ্র্য-বাড়ছে-থামানের-নতুন-কৌশল-কোথায়"
+  "url": "https://www.prothomalo.com/opinion/column/ক্ষুধা-ও-দারিদ্র্য-বাড়ছে-থামানের-নতুন-কৌশল-কোথায়",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1859,7 +2089,8 @@
   "kind": "press",
   "title": "বাংলাদেশের অর্থনীতিকে ব্যাখ্যা করা কঠিন কেন?",
   "date": "2020-11-30",
-  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশের-অর্থনীতিকে-ব্যাখ্যা-করা-কঠিন-কেন"
+  "url": "https://www.prothomalo.com/opinion/column/বাংলাদেশের-অর্থনীতিকে-ব্যাখ্যা-করা-কঠিন-কেন",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1867,7 +2098,8 @@
   "kind": "press",
   "title": "একটি উদ্যান ধ্বংসের ‘উন্নয়ন’",
   "date": "2020-11-25",
-  "url": "https://www.prothomalo.com/opinion/column/একটি-উদ্যান-ধ্বংসের-উন্নয়ন"
+  "url": "https://www.prothomalo.com/opinion/column/একটি-উদ্যান-ধ্বংসের-উন্নয়ন",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -1875,7 +2107,8 @@
   "kind": "press",
   "title": "ওয়াসার এমডি ১১ বছরে কী করেছেন?",
   "date": "2020-07-24",
-  "url": "https://www.prothomalo.com/opinion/article/1670930/"
+  "url": "https://www.prothomalo.com/opinion/article/1670930/",
+  "topic": "environment"
  },
  {
   "outlet": "Desh Rupantor",
@@ -1883,7 +2116,8 @@
   "kind": "press",
   "title": "চাঁদ দেখা: যন্ত্র নয় বরং তন্ত্র মন্ত্র ঠিক করুন!",
   "date": "2020-04-24",
-  "url": "https://www.deshrupantor.com/opinion/2020/04/24/213430"
+  "url": "https://www.deshrupantor.com/opinion/2020/04/24/213430",
+  "topic": "society"
  },
  {
   "outlet": "Desh Rupantor",
@@ -1891,7 +2125,8 @@
   "kind": "press",
   "title": "করোনার প্রভাব সামলাতে চাই নতুন শ্রমবাজার",
   "date": "2020-04-22",
-  "url": "https://www.deshrupantor.com/editorial-news/2020/04/22/212774"
+  "url": "https://www.deshrupantor.com/editorial-news/2020/04/22/212774",
+  "topic": "society"
  },
  {
   "outlet": "Share Biz",
@@ -1900,7 +2135,8 @@
   "title": "ইন্টারেস্ট রেট ক্যাপ ও ক্রেডিট রেটিং অবকাঠামো",
   "date": "2020-02-27",
   "url": "https://web.archive.org/web/2024/https://sharebiz.net/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F-%E0%A6%B0%E0%A7%87%E0%A6%9F-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA-%E0%A6%93-%E0%A6%95%E0%A7%8D/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1908,7 +2144,8 @@
   "kind": "press",
   "title": "বিদ্যুৎ খাতে লাভের গুড় কারা খাচ্ছে?",
   "date": "2020-02-22",
-  "url": "https://www.prothomalo.com/opinion/reaction/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B2%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A7%9C-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%96%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87"
+  "url": "https://www.prothomalo.com/opinion/reaction/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B2%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A7%9C-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%96%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo English",
@@ -1916,7 +2153,8 @@
   "kind": "press",
   "title": "Govt in desperate search of money",
   "date": "2020-02-16",
-  "url": "https://en.prothomalo.com/opinion/Govt-in-desperate-search-of-money"
+  "url": "https://en.prothomalo.com/opinion/Govt-in-desperate-search-of-money",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1924,7 +2162,8 @@
   "kind": "press",
   "title": "টাকার খোঁজে দিশেহারা সরকার",
   "date": "2020-02-15",
-  "url": "https://www.prothomalo.com/opinion/%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0"
+  "url": "https://www.prothomalo.com/opinion/%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0",
+  "topic": "economy"
  },
  {
   "outlet": "Share Biz",
@@ -1933,7 +2172,8 @@
   "title": "বর্জ্য নিষ্কাশন ব্যবস্থাপনা উন্নত করে মশা নিধন সম্ভব",
   "date": "2019-08-18",
   "url": "https://web.archive.org/web/2024/http://sharebiz.net/%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%A8-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "environment"
  },
  {
   "outlet": "Share Biz",
@@ -1942,7 +2182,8 @@
   "title": "ধাঁধা ও ধান্ধায় বিপর্যস্ত ধান ব্যবস্থাপনা আধুনিক ভর্তুকি বরাদ্দ প্রস্তাব",
   "date": "2019-06-27",
   "url": "https://web.archive.org/web/2024/http://sharebiz.net/%E0%A6%A7%E0%A6%BE%E0%A6%81%E0%A6%A7%E0%A6%BE-%E0%A6%93-%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%8D/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "environment"
  },
  {
   "outlet": "Share Biz",
@@ -1951,7 +2192,8 @@
   "title": "কারিগরি উৎকর্ষের যুগে কাস্টমস বন্ড কমিশনারেটের যৌক্তিকতা নেই",
   "date": "2019-02-05",
   "url": "https://web.archive.org/web/2024/http://sharebiz.net/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%97%E0%A6%B0%E0%A6%BF-%E0%A6%89%E0%A7%8E%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AF%E0%A7%81%E0%A6%97%E0%A7%87-%E0%A6%95%E0%A6%BE/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "economy"
  },
  {
   "outlet": "Prothom Alo",
@@ -1959,7 +2201,8 @@
   "kind": "press",
   "title": "বিদ্যুৎ বাড়লেও বাড়েনি বিতরণ সক্ষমতা",
   "date": "2019-01-12",
-  "url": "https://www.prothomalo.com/opinion/article/1574210/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A7%87%E0%A6%A8%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE"
+  "url": "https://www.prothomalo.com/opinion/article/1574210/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A7%87%E0%A6%A8%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE",
+  "topic": "energy"
  },
  {
   "outlet": "Share Biz",
@@ -1968,7 +2211,8 @@
   "title": "আওয়ামী লীগের নির্বাচনী ইশতেহার নাগরিক প্রত্যাশা ও প্রাপ্তি",
   "date": "2018-12-29",
   "url": "https://web.archive.org/web/2024/http://sharebiz.net/%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8%E0%A7%80-%E0%A6%87/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "politics"
  },
  {
   "outlet": "Share Biz",
@@ -1977,7 +2221,8 @@
   "title": "নির্মাণের এক বছরেই ঝুঁকিপূর্ণ কেন ঢাকা-চট্টগ্রাম মহাসড়ক",
   "date": "2018-11-30",
   "url": "https://web.archive.org/web/2024/http://sharebiz.net/%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%87-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "environment"
  },
  {
   "outlet": "Share Biz",
@@ -1986,7 +2231,8 @@
   "title": "কৌশলগত বিদ্যুৎ অবকাঠামো রাষ্ট্রীয় খাতে থাকা আবশ্যক",
   "date": "2018-11-23",
   "url": "https://web.archive.org/web/2024/https://sharebiz.net/%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%E0%A6%97%E0%A6%A4-%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%85%E0%A6%AC%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A6%BE%E0%A6%AE%E0%A7%8B/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "energy"
  },
  {
   "outlet": "Prothom Alo English",
@@ -1994,7 +2240,8 @@
   "kind": "press",
   "title": "Organised crime and corruption lead to deaths on the road",
   "date": "2018-08-03",
-  "url": "https://en.prothomalo.com/opinion/Organised-crime-and-corruption-lead-to-deaths-on"
+  "url": "https://en.prothomalo.com/opinion/Organised-crime-and-corruption-lead-to-deaths-on",
+  "topic": "environment"
  },
  {
   "outlet": "Prothom Alo",
@@ -2002,7 +2249,8 @@
   "kind": "press",
   "title": "অধঃপতনের কালে পেশাজীবী সংকট",
   "date": "2018-07-12",
-  "url": "https://www.prothomalo.com/opinion/article/1530901"
+  "url": "https://www.prothomalo.com/opinion/article/1530901",
+  "topic": "society"
  },
  {
   "outlet": "Prothom Alo",
@@ -2010,7 +2258,8 @@
   "kind": "press",
   "title": "'ইয়াবা-সুন্দরী'র সাম্রাজ্য বনাম বন্দুকযুদ্ধের ছলনা",
   "date": "2018-05-30",
-  "url": "https://www.prothomalo.com/opinion/column/%E2%80%98%E0%A6%87%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%BE-%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A7%80%E2%80%99%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%95%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A6%B2%E0%A6%A8%E0%A6%BE"
+  "url": "https://www.prothomalo.com/opinion/column/%E2%80%98%E0%A6%87%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%BE-%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A7%80%E2%80%99%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%95%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A6%B2%E0%A6%A8%E0%A6%BE",
+  "topic": "politics"
  },
  {
   "outlet": "Prothom Alo",
@@ -2018,7 +2267,8 @@
   "kind": "press",
   "title": "বঙ্গবন্ধু স্যাটেলাইটের বাস্তব কাজ ও কল্পনাবিলাস",
   "date": "2018-05-16",
-  "url": "https://www.prothomalo.com/opinion/column/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81-%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC-%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%93-%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%B8"
+  "url": "https://www.prothomalo.com/opinion/column/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81-%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC-%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%93-%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%B8",
+  "topic": "technology"
  },
  {
   "outlet": "Share Biz",
@@ -2027,7 +2277,8 @@
   "title": "নতুন সেতু নির্মাণ হয়ে উঠুক নিখুঁত ও টেকসই",
   "date": "2018-03-14",
   "url": "https://web.archive.org/web/2024/https://sharebiz.net/%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A3-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%89%E0%A6%A0%E0%A7%81/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "environment"
  },
  {
   "outlet": "Share Biz",
@@ -2036,7 +2287,8 @@
   "title": "বাংলাদেশে খাদ্য নিরাপত্তার চ্যালেঞ্জ ও করণীয়",
   "date": "2016-12-26",
   "url": "https://web.archive.org/web/2024/http://sharebiz.net/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%96%E0%A6%BE%E0%A6%A6%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D-3/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "environment"
  },
  {
   "outlet": "Joban",
@@ -2045,7 +2297,8 @@
   "title": "গণপ্রতিরোধ এবং ‘জাতীয় কমিটি’র আন্দোলনের চরিত্র",
   "date": "2016-08-30",
   "url": "https://web.archive.org/web/2024/http://jobanbd.com/%E0%A6%97%E0%A6%A3%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%95%E0%A6%AE/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "energy"
  },
  {
   "outlet": "Joban",
@@ -2054,6 +2307,7 @@
   "title": "সুন্দরবনের শত্রু-মিত্র",
   "date": "2016-08-20",
   "url": "https://web.archive.org/web/2024/http://jobanbd.com/%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%81-%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0/",
-  "note": "archived copy"
+  "note": "archived copy",
+  "topic": "environment"
  }
 ]

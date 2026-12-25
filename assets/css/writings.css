@@ -8,6 +8,15 @@
 }
 .wr-tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
 .wr-count { font-weight: 500; color: var(--ink-soft); margin-left: 6px; font-variant-numeric: tabular-nums; }
+.wr-topics { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.wr-topics button {
+  background: none; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; min-height: 40px;
+  font: 500 0.92rem var(--sans); color: var(--ink); cursor: pointer;
+}
+.wr-topics button:hover { border-color: var(--accent); }
+.wr-topics button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.wr-topics button[aria-pressed="true"] .wr-count { color: inherit; }
+.wr-topics button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .wr-controls { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 12px; }
 .wr-controls input, .wr-controls select {
   font: 400 1rem var(--sans); color: var(--ink); background: var(--paper);
@@ -29,6 +38,8 @@ a.wr-title:hover { text-decoration: underline; text-decoration-color: var(--acce
 .wr-foot { color: var(--ink-soft); font-size: 0.9rem; max-width: 72ch; margin-top: 48px; }
 @media (max-width: 640px) {
   .wr-head { padding: 40px 0 20px; }
+  .wr-topics { flex-wrap: nowrap; overflow-x: auto; margin-inline: -24px; padding: 3px 24px 8px; }
+  .wr-topics button { flex: none; white-space: nowrap; padding: 8px 12px; font-size: 0.86rem; }
   .wr-item { grid-template-columns: 1fr; gap: 2px; }
   .wr-controls select { flex: 1 1 45%; min-width: 0; }
 }
