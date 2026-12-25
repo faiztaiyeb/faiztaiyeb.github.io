@@ -191,6 +191,17 @@ a { color: inherit; }
   .lang-btn { padding: 10px 14px; font-size: 0.82rem; }
 }
 
+/* Narrow phones: keep the menu button on screen beside the language switch */
+@media (max-width: 480px) {
+  .header-inner { gap: 10px; }
+  .header-tools { gap: 6px; flex-shrink: 0; }
+  .brand { font-size: 1.05rem; min-width: 0; }
+  .lang-btn { padding: 10px 9px; font-size: 0.78rem; }
+}
+@media (max-width: 374px) {
+  .brand { white-space: normal; line-height: 1.15; }
+}
+
 /* ---------- Sections (shared) ---------- */
 .section { padding: 96px 0; scroll-margin-top: 68px; }
 #top { scroll-margin-top: 68px; }
