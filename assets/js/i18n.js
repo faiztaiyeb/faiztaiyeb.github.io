@@ -88,6 +88,7 @@ window.TRANSLATIONS = {
     "books.subheading": "Author of nine books on Bangladesh's economy, development, and technology, and a widely read columnist on energy and digital policy.",
     "books.columns_heading": "Selected Columns",
     "books.more_label": "More writing:",
+    "books.catalog_cta": "Browse all writings",
 
     "contact.eyebrow": "Contact",
     "contact.heading": "Get in Touch",
@@ -187,6 +188,7 @@ window.TRANSLATIONS = {
     "books.subheading": "Auteur van negen boeken over de economie, ontwikkeling en technologie van Bangladesh, en veelgelezen columnist over energie- en digitaal beleid.",
     "books.columns_heading": "Uitgelichte columns",
     "books.more_label": "Meer schrijfwerk:",
+    "books.catalog_cta": "Bekijk alle publicaties",
 
     "contact.eyebrow": "Contact",
     "contact.heading": "Neem contact op",
@@ -286,6 +288,7 @@ window.TRANSLATIONS = {
     "books.subheading": "বাংলাদেশের অর্থনীতি, উন্নয়ন ও প্রযুক্তি নিয়ে লেখা নয়টি বইয়ের প্রণেতা, এবং জ্বালানি ও ডিজিটাল নীতি বিষয়ে ব্যাপক পঠিত কলামিস্ট।",
     "books.columns_heading": "নির্বাচিত কলাম",
     "books.more_label": "আরও লেখা:",
+    "books.catalog_cta": "সব লেখা দেখুন",
 
     "contact.eyebrow": "যোগাযোগ",
     "contact.heading": "যোগাযোগ করুন",
