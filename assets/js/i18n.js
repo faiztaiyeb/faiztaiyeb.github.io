@@ -11,7 +11,7 @@ window.TRANSLATIONS = {
     "nav.books": "Books & Writing",
     "nav.contact": "Contact",
 
-    "hero.eyebrow": "Maastricht, The Netherlands",
+    "hero.eyebrow": "The Netherlands",
     "hero.tagline": "Telecom & Technology Executive · Former Special Assistant to the Chief Adviser, Government of Bangladesh · Author",
     "hero.intro": "Twenty years building the networks, data centres, and digital policy that connect nations — from radio-access network architecture at a leading European operator to the cabinet table of Bangladesh's interim government, with nine published books along the way.",
     "hero.cta_primary": "View my career",
@@ -19,7 +19,7 @@ window.TRANSLATIONS = {
 
     "about.eyebrow": "About",
     "about.heading": "About Faiz",
-    "about.p1": "Faiz Ahmad Taiyeb is a Bangladeshi-Dutch telecommunications architect, digital-policy adviser, and author based in Maastricht, the Netherlands. Over a twenty-year career spanning Ericsson, VodafoneZiggo, and the Government of Bangladesh, he has worked at every layer of the digital world — from radio-network engineering and hyperscale data-centre design to national cybersecurity legislation and cabinet-level policy.",
+    "about.p1": "Faiz Ahmad Taiyeb is a Bangladeshi-Dutch telecommunications architect, digital-policy adviser, and author based in the Netherlands. Over a twenty-year career spanning Ericsson, VodafoneZiggo, and the Government of Bangladesh, he has worked at every layer of the digital world — from radio-network engineering and hyperscale data-centre design to national cybersecurity legislation and cabinet-level policy.",
     "about.p2": "Between 2024 and 2026 he served as Special Assistant to the Chief Adviser of Bangladesh, Nobel Peace Prize laureate Professor Muhammad Yunus, with the status of Minister of State. In that role he directed twelve state-owned telecom and technology companies and led the drafting of the country's first personal-data-protection law, its cybersecurity legislation, and its national digital-transformation strategy.",
     "about.p3": "He is also the author of nine books on Bangladesh's development, and a columnist on energy and technology policy for Prothom Alo, The Daily Star, and The Business Standard.",
 
@@ -94,7 +94,7 @@ window.TRANSLATIONS = {
     "contact.heading": "Get in Touch",
     "contact.body": "For advisory engagements, speaking invitations, or media enquiries, reach out by email or connect on LinkedIn.",
     "contact.cta": "Send an email",
-    "contact.location_label": "Based in Maastricht, the Netherlands",
+    "contact.location_label": "Based in the Netherlands",
 
     "footer.rights": "© 2026 Faiz Ahmad Taiyeb. All rights reserved.",
     "footer.photo_credit": "Photo © Nahid Hossain, CC BY-SA 4.0"
@@ -111,7 +111,7 @@ window.TRANSLATIONS = {
     "nav.books": "Boeken & Schrijven",
     "nav.contact": "Contact",
 
-    "hero.eyebrow": "Maastricht, Nederland",
+    "hero.eyebrow": "Nederland",
     "hero.tagline": "Telecom- en technologiebestuurder · Voormalig Speciaal Assistent van de Chief Adviser, regering van Bangladesh · Auteur",
     "hero.intro": "Twintig jaar bouwen aan de netwerken, datacenters en digitale beleidskaders die naties verbinden — van radionetwerkarchitectuur bij een toonaangevende Europese operator tot aan de kabinetstafel van de interim-regering van Bangladesh, met negen gepubliceerde boeken onderweg.",
     "hero.cta_primary": "Bekijk mijn loopbaan",
@@ -119,7 +119,7 @@ window.TRANSLATIONS = {
 
     "about.eyebrow": "Over mij",
     "about.heading": "Over Faiz",
-    "about.p1": "Faiz Ahmad Taiyeb is een Bengaals-Nederlandse telecomarchitect, adviseur digitaal beleid en auteur, gevestigd in Maastricht. In een carrière van twintig jaar bij Ericsson, VodafoneZiggo en de regering van Bangladesh heeft hij op elk niveau van de digitale wereld gewerkt — van radionetwerktechniek en grootschalig datacenterontwerp tot nationale cyberbeveiligingswetgeving en beleid op kabinetsniveau.",
+    "about.p1": "Faiz Ahmad Taiyeb is een Bengaals-Nederlandse telecomarchitect, adviseur digitaal beleid en auteur, gevestigd in Nederland. In een carrière van twintig jaar bij Ericsson, VodafoneZiggo en de regering van Bangladesh heeft hij op elk niveau van de digitale wereld gewerkt — van radionetwerktechniek en grootschalig datacenterontwerp tot nationale cyberbeveiligingswetgeving en beleid op kabinetsniveau.",
     "about.p2": "Tussen 2024 en 2026 was hij Speciaal Assistent van de Chief Adviser van Bangladesh, Nobelprijswinnaar voor de Vrede professor Muhammad Yunus, met de status van staatsminister. In die functie leidde hij twaalf staatsbedrijven in telecom en technologie en droeg hij de verantwoordelijkheid voor het opstellen van de eerste wet op gegevensbescherming, de cyberbeveiligingswetgeving en de nationale strategie voor digitale transformatie van het land.",
     "about.p3": "Hij is tevens auteur van negen boeken over de ontwikkeling van Bangladesh, en columnist over energie- en technologiebeleid voor Prothom Alo, The Daily Star en The Business Standard.",
 
@@ -194,7 +194,7 @@ window.TRANSLATIONS = {
     "contact.heading": "Neem contact op",
     "contact.body": "Voor adviesopdrachten, sprekersverzoeken of persvragen kunt u contact opnemen per e-mail of via LinkedIn.",
     "contact.cta": "Stuur een e-mail",
-    "contact.location_label": "Gevestigd in Maastricht, Nederland",
+    "contact.location_label": "Gevestigd in Nederland",
 
     "footer.rights": "© 2026 Faiz Ahmad Taiyeb. Alle rechten voorbehouden.",
     "footer.photo_credit": "Foto © Nahid Hossain, CC BY-SA 4.0"
@@ -211,7 +211,7 @@ window.TRANSLATIONS = {
     "nav.books": "বই ও লেখালেখি",
     "nav.contact": "যোগাযোগ",
 
-    "hero.eyebrow": "মাস্ট্রিখট, নেদারল্যান্ডস",
+    "hero.eyebrow": "নেদারল্যান্ডস",
     "hero.tagline": "টেলিকম ও প্রযুক্তি নির্বাহী · বাংলাদেশ সরকারের প্রধান উপদেষ্টার সাবেক বিশেষ সহকারী · লেখক",
     "hero.intro": "বিশ বছর ধরে দেশগুলোকে সংযুক্ত করে এমন নেটওয়ার্ক, ডেটা সেন্টার ও ডিজিটাল নীতিমালা গড়ে তোলার অভিজ্ঞতা — ইউরোপের একটি শীর্ষস্থানীয় টেলিকম অপারেটরের রেডিও অ্যাক্সেস নেটওয়ার্ক স্থাপত্য থেকে শুরু করে বাংলাদেশের অন্তর্বর্তী সরকারের মন্ত্রিসভা পর্যন্ত, সঙ্গে প্রকাশিত নয়টি বই।",
     "hero.cta_primary": "কর্মজীবন দেখুন",
@@ -219,7 +219,7 @@ window.TRANSLATIONS = {
 
     "about.eyebrow": "পরিচিতি",
     "about.heading": "ফয়েজ সম্পর্কে",
-    "about.p1": "ফয়েজ আহমদ তৈয়্যব একজন বাংলাদেশি-ওলন্দাজ টেলিযোগাযোগ স্থপতি, ডিজিটাল নীতি উপদেষ্টা ও লেখক, বর্তমানে নেদারল্যান্ডসের মাস্ট্রিখটে বসবাস করেন। এরিকসন, ভোডাফোনজিগো এবং বাংলাদেশ সরকারে বিশ বছরের কর্মজীবনে তিনি ডিজিটাল বিশ্বের প্রতিটি স্তরে কাজ করেছেন — রেডিও নেটওয়ার্ক প্রকৌশল ও বৃহৎ পরিসরের ডেটা সেন্টার নকশা থেকে শুরু করে জাতীয় সাইবার নিরাপত্তা আইন ও মন্ত্রিসভা পর্যায়ের নীতিনির্ধারণ পর্যন্ত।",
+    "about.p1": "ফয়েজ আহমদ তৈয়্যব একজন বাংলাদেশি-ওলন্দাজ টেলিযোগাযোগ স্থপতি, ডিজিটাল নীতি উপদেষ্টা ও লেখক, বর্তমানে নেদারল্যান্ডসে বসবাস করেন। এরিকসন, ভোডাফোনজিগো এবং বাংলাদেশ সরকারে বিশ বছরের কর্মজীবনে তিনি ডিজিটাল বিশ্বের প্রতিটি স্তরে কাজ করেছেন — রেডিও নেটওয়ার্ক প্রকৌশল ও বৃহৎ পরিসরের ডেটা সেন্টার নকশা থেকে শুরু করে জাতীয় সাইবার নিরাপত্তা আইন ও মন্ত্রিসভা পর্যায়ের নীতিনির্ধারণ পর্যন্ত।",
     "about.p2": "২০২৪ থেকে ২০২৬ সাল পর্যন্ত তিনি নোবেল শান্তি পুরস্কারজয়ী অধ্যাপক মুহাম্মদ ইউনূসের নেতৃত্বাধীন প্রধান উপদেষ্টার বিশেষ সহকারী হিসেবে দায়িত্ব পালন করেন, প্রতিমন্ত্রীর মর্যাদায়। এই দায়িত্বে তিনি সরকারের মালিকানাধীন বারোটি টেলিকম ও প্রযুক্তি প্রতিষ্ঠান পরিচালনা করেন এবং দেশের প্রথম ব্যক্তিগত তথ্য সুরক্ষা আইন, সাইবার নিরাপত্তা আইন ও জাতীয় ডিজিটাল রূপান্তর কৌশল প্রণয়নে নেতৃত্ব দেন।",
     "about.p3": "তিনি বাংলাদেশের উন্নয়ন নিয়ে লেখা নয়টি বইয়ের প্রণেতা এবং প্রথম আলো, দ্য ডেইলি স্টার ও দ্য বিজনেস স্ট্যান্ডার্ড পত্রিকায় জ্বালানি ও প্রযুক্তি নীতি বিষয়ে নিয়মিত কলাম লেখেন।",
 
@@ -294,7 +294,7 @@ window.TRANSLATIONS = {
     "contact.heading": "যোগাযোগ করুন",
     "contact.body": "পরামর্শমূলক দায়িত্ব, বক্তৃতার আমন্ত্রণ বা সংবাদমাধ্যমের অনুসন্ধানের জন্য ইমেইল অথবা লিংকডইনের মাধ্যমে যোগাযোগ করুন।",
     "contact.cta": "ইমেইল পাঠান",
-    "contact.location_label": "নেদারল্যান্ডসের মাস্ট্রিখটে বসবাসরত",
+    "contact.location_label": "নেদারল্যান্ডসে বসবাসরত",
 
     "footer.rights": "© ২০২৬ ফয়েজ আহমদ তৈয়্যব। সর্বস্বত্ব সংরক্ষিত।",
     "footer.photo_credit": "ছবি © নাহিদ হোসেন, CC BY-SA 4.0"
